@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T01:14:21Z",
+ "generated_at": "2026-12-01T02:54:44Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -154,7 +154,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1733 messages, 196 séries nucléaires"
+   "msg": "1733 messages, 169 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
