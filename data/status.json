@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:08:37Z",
+ "generated_at": "2026-12-01T01:14:21Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -89,7 +89,7 @@
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "19 jours"
+   "msg": "15 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -154,7 +154,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1758 messages, 192 séries nucléaires"
+   "msg": "1733 messages, 196 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -169,7 +169,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "11 séances lues, 488 au total"
+   "msg": "12 séances lues, 488 au total"
   }
  ]
 }

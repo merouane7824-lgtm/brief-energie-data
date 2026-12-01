@@ -1,54 +1,7 @@
 {
- "generated_at": "2026-11-30T20:08:37Z",
- "today": "2026-11-30",
+ "generated_at": "2026-12-01T01:14:21Z",
+ "today": "2026-12-01",
  "series": {
-  "2026-10-26": {
-   "spot_h": [
-    44.35,
-    47.3,
-    38.3,
-    34.59,
-    40.7,
-    65.86,
-    144.4,
-    236.41,
-    238.78,
-    220.59,
-    172.02,
-    164.18,
-    156.27,
-    131.06,
-    150.88,
-    183.31,
-    210.38,
-    247.72,
-    258.28,
-    247.86,
-    207.76,
-    175.08,
-    152.5,
-    118.54
-   ],
-   "spot_fr": 153.63,
-   "pump_gw": 0.74,
-   "bio_gw": 0.78,
-   "gas_gw": 1.06,
-   "coal_gw": 0.04,
-   "hydro_gw": 5.47,
-   "nuc_gw": 36.9,
-   "solar_gw": 2.5,
-   "wind_gw": 8.9,
-   "exp_borders": {
-    "BE": -0.34,
-    "DE": 0.28,
-    "CH": 1.22,
-    "IT": 2.23,
-    "ES": 1.48,
-    "GB": -0.26
-   },
-   "exp_net_gw": 4.61,
-   "load_gw": 50.32
-  },
   "2026-10-27": {
    "spot_h": [
     126.61,
@@ -1647,7 +1600,25 @@
     210.26,
     198.99
    ],
-   "spot_fr": 241.39
+   "spot_fr": 241.39,
+   "pump_gw": 0.73,
+   "bio_gw": 0.7,
+   "gas_gw": 6.39,
+   "coal_gw": 0.04,
+   "hydro_gw": 6.89,
+   "nuc_gw": 46.5,
+   "solar_gw": 1.7,
+   "wind_gw": 4.8,
+   "exp_borders": {
+    "BE": -0.68,
+    "DE": 1.0,
+    "CH": 0.73,
+    "IT": 2.73,
+    "ES": 0.26,
+    "GB": -1.67
+   },
+   "exp_net_gw": 2.37,
+   "load_gw": 64.01
   },
   "2026-12-01": {
    "spot_h": [
@@ -1681,23 +1652,6 @@
  },
  "forecast": [
   {
-   "date": "2026-11-30",
-   "src": {
-    "cons_gw": "RTE D-1",
-    "cons_min_gw": "ENTSO-E week-ahead",
-    "cons_max_gw": "ENTSO-E week-ahead",
-    "solar_gw": "ENTSO-E day-ahead",
-    "nuc_avail_gw": "ENTSO-E indisponibilités",
-    "wind_gw": "ENTSO-E day-ahead"
-   },
-   "cons_gw": 65.13,
-   "cons_min_gw": 50.43,
-   "cons_max_gw": 71.38,
-   "solar_gw": 1.78,
-   "nuc_avail_gw": 47.1,
-   "wind_gw": 4.25
-  },
-  {
    "date": "2026-12-01",
    "src": {
     "cons_gw": "RTE D-1",
@@ -1711,7 +1665,7 @@
    "cons_min_gw": 54.73,
    "cons_max_gw": 72.38,
    "solar_gw": 1.21,
-   "nuc_avail_gw": 47.95,
+   "nuc_avail_gw": 47.93,
    "wind_gw": 6.35
   },
   {
@@ -1724,7 +1678,7 @@
    },
    "cons_min_gw": 54.44,
    "cons_max_gw": 71.97,
-   "cons_gw": 64.61,
+   "cons_gw": 64.6,
    "nuc_avail_gw": 47.95
   },
   {
@@ -1732,12 +1686,12 @@
    "src": {
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE WEEKLY",
+    "cons_gw": "RTE D-2",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
    "cons_min_gw": 52.69,
    "cons_max_gw": 71.28,
-   "cons_gw": 61.56,
+   "cons_gw": 63.91,
    "nuc_avail_gw": 48.55
   },
   {
@@ -1809,8 +1763,10 @@
   {
    "date": "2026-12-10",
    "src": {
+    "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
+   "cons_gw": 67.07,
    "nuc_avail_gw": 50.67
   },
   {
@@ -2364,1935 +2320,1936 @@
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 53.83
+   "nuc_avail_gw": 52.01
   },
   {
    "date": "2027-02-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 53.83
+   "nuc_avail_gw": 52.01
   },
   {
    "date": "2027-03-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 53.83
+   "nuc_avail_gw": 52.01
   },
   {
    "date": "2027-03-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 53.83
+   "nuc_avail_gw": 52.01
   },
   {
    "date": "2027-03-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 52.92
   },
   {
    "date": "2027-03-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 52.92
   },
   {
    "date": "2027-03-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 52.92
   },
   {
    "date": "2027-03-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.74
+   "nuc_avail_gw": 49.61
   },
   {
    "date": "2027-03-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 53.83
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-03-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 53.83
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-03-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.72
+   "nuc_avail_gw": 49.58
   },
   {
    "date": "2027-03-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.72
+   "nuc_avail_gw": 49.58
   },
   {
    "date": "2027-03-31",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.72
+   "nuc_avail_gw": 49.58
   },
   {
    "date": "2027-04-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.72
+   "nuc_avail_gw": 49.58
   },
   {
    "date": "2027-04-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.72
+   "nuc_avail_gw": 49.58
   },
   {
    "date": "2027-04-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.58
+   "nuc_avail_gw": 46.45
   },
   {
    "date": "2027-04-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.92
+   "nuc_avail_gw": 47.78
   },
   {
    "date": "2027-04-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.92
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.92
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.92
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.92
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.92
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.01
+   "nuc_avail_gw": 47.78
   },
   {
    "date": "2027-04-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.01
+   "nuc_avail_gw": 47.78
   },
   {
    "date": "2027-04-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.01
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.01
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.01
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.01
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.01
+   "nuc_avail_gw": 48.69
   },
   {
    "date": "2027-04-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-04-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-05-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-05-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.21
+   "nuc_avail_gw": 47.8
   },
   {
    "date": "2027-05-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.12
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.8
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.8
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.8
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.8
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.8
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.8
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.8
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.3
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.3
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.3
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.3
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.3
+   "nuc_avail_gw": 48.72
   },
   {
    "date": "2027-05-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.21
+   "nuc_avail_gw": 49.63
   },
   {
    "date": "2027-05-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.21
+   "nuc_avail_gw": 49.63
   },
   {
    "date": "2027-05-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.96
+   "nuc_avail_gw": 49.63
   },
   {
    "date": "2027-05-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.96
+   "nuc_avail_gw": 49.63
   },
   {
    "date": "2027-05-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.96
+   "nuc_avail_gw": 49.63
   },
   {
    "date": "2027-05-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.96
+   "nuc_avail_gw": 49.63
   },
   {
    "date": "2027-05-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.96
+   "nuc_avail_gw": 49.63
   },
   {
    "date": "2027-05-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.96
+   "nuc_avail_gw": 49.63
   },
   {
    "date": "2027-05-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.84
+   "nuc_avail_gw": 50.51
   },
   {
    "date": "2027-05-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.84
+   "nuc_avail_gw": 50.51
   },
   {
    "date": "2027-05-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.84
+   "nuc_avail_gw": 50.51
   },
   {
    "date": "2027-05-31",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.84
+   "nuc_avail_gw": 50.51
   },
   {
    "date": "2027-06-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.84
+   "nuc_avail_gw": 50.51
   },
   {
    "date": "2027-06-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.84
+   "nuc_avail_gw": 50.51
   },
   {
    "date": "2027-06-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.84
+   "nuc_avail_gw": 50.51
   },
   {
    "date": "2027-06-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.84
+   "nuc_avail_gw": 50.51
   },
   {
    "date": "2027-06-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.65
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-06-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.65
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-06-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.65
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-06-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.65
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-06-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.65
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-06-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.65
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-06-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.65
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-06-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.34
+   "nuc_avail_gw": 49.42
   },
   {
    "date": "2027-06-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.34
+   "nuc_avail_gw": 49.42
   },
   {
    "date": "2027-06-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.34
+   "nuc_avail_gw": 49.42
   },
   {
    "date": "2027-06-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.34
+   "nuc_avail_gw": 49.42
   },
   {
    "date": "2027-06-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.4
+   "nuc_avail_gw": 49.47
   },
   {
    "date": "2027-06-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.76
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-06-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.76
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-06-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.76
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-06-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 44.76
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-06-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-06-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-07-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-07-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-07-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-07-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 50.73
   },
   {
    "date": "2027-07-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.67
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.68
+   "nuc_avail_gw": 48.93
   },
   {
    "date": "2027-07-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.68
+   "nuc_avail_gw": 48.93
   },
   {
    "date": "2027-07-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 45.68
+   "nuc_avail_gw": 48.93
   },
   {
    "date": "2027-07-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.5
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-07-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.5
+   "nuc_avail_gw": 50.75
   },
   {
    "date": "2027-07-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.59
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-07-31",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 46.56
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.06
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.06
+   "nuc_avail_gw": 49.81
   },
   {
    "date": "2027-08-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 51.12
   },
   {
    "date": "2027-08-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 51.12
   },
   {
    "date": "2027-08-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 51.12
   },
   {
    "date": "2027-08-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.7
+   "nuc_avail_gw": 51.12
   },
   {
    "date": "2027-08-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.7
+   "nuc_avail_gw": 51.12
   },
   {
    "date": "2027-08-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 49.79
   },
   {
    "date": "2027-08-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 49.79
   },
   {
    "date": "2027-08-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 49.79
   },
   {
    "date": "2027-08-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 49.79
   },
   {
    "date": "2027-08-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 49.79
   },
   {
    "date": "2027-08-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 49.79
   },
   {
    "date": "2027-08-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.37
+   "nuc_avail_gw": 49.79
   },
   {
    "date": "2027-08-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-08-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-08-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-08-31",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-09-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-09-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-09-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-09-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.54
+   "nuc_avail_gw": 47.96
   },
   {
    "date": "2027-09-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.54
+   "nuc_avail_gw": 47.96
   },
   {
    "date": "2027-09-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.54
+   "nuc_avail_gw": 47.96
   },
   {
    "date": "2027-09-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-09-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-09-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.45
+   "nuc_avail_gw": 48.87
   },
   {
    "date": "2027-09-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.33
+   "nuc_avail_gw": 49.75
   },
   {
    "date": "2027-09-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.93
+   "nuc_avail_gw": 51.35
   },
   {
    "date": "2027-09-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.93
+   "nuc_avail_gw": 51.35
   },
   {
    "date": "2027-09-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.24
+   "nuc_avail_gw": 52.66
   },
   {
    "date": "2027-09-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.24
+   "nuc_avail_gw": 52.66
   },
   {
    "date": "2027-09-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.24
+   "nuc_avail_gw": 52.66
   },
   {
    "date": "2027-09-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.24
+   "nuc_avail_gw": 52.66
   },
   {
    "date": "2027-09-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.24
+   "nuc_avail_gw": 52.66
   },
   {
    "date": "2027-09-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.91
+   "nuc_avail_gw": 51.33
   },
   {
    "date": "2027-09-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.91
+   "nuc_avail_gw": 51.33
   },
   {
    "date": "2027-09-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-09-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-10-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.22
+   "nuc_avail_gw": 52.64
   },
   {
    "date": "2027-10-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.73
+   "nuc_avail_gw": 52.16
   },
   {
    "date": "2027-10-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.73
+   "nuc_avail_gw": 52.16
   },
   {
    "date": "2027-10-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.65
+   "nuc_avail_gw": 53.07
   },
   {
    "date": "2027-10-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 53.55
+   "nuc_avail_gw": 53.98
   },
   {
    "date": "2027-10-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.47
+   "nuc_avail_gw": 54.89
   },
   {
    "date": "2027-10-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.47
+   "nuc_avail_gw": 54.89
   },
   {
    "date": "2027-10-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.47
+   "nuc_avail_gw": 54.89
   },
   {
    "date": "2027-10-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.73
+   "nuc_avail_gw": 51.15
   },
   {
    "date": "2027-10-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.73
+   "nuc_avail_gw": 51.15
   },
   {
    "date": "2027-10-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.73
+   "nuc_avail_gw": 51.15
   },
   {
    "date": "2027-10-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.73
+   "nuc_avail_gw": 51.15
   },
   {
    "date": "2027-10-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.73
+   "nuc_avail_gw": 51.15
   },
   {
    "date": "2027-10-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.73
+   "nuc_avail_gw": 51.15
   },
   {
    "date": "2027-10-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 51.64
+   "nuc_avail_gw": 52.05
   },
   {
    "date": "2027-10-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.93
+   "nuc_avail_gw": 49.34
   },
   {
    "date": "2027-10-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.93
+   "nuc_avail_gw": 49.34
   },
   {
    "date": "2027-10-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.93
+   "nuc_avail_gw": 49.34
   },
   {
    "date": "2027-10-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 50.23
   },
   {
    "date": "2027-10-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.02
   },
   {
    "date": "2027-10-31",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.02
   },
   {
    "date": "2027-11-01",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.94
   },
   {
    "date": "2027-11-02",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.94
   },
   {
    "date": "2027-11-03",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.94
   },
   {
    "date": "2027-11-04",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.94
   },
   {
    "date": "2027-11-05",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.94
   },
   {
    "date": "2027-11-06",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.94
   },
   {
    "date": "2027-11-07",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 47.6
+   "nuc_avail_gw": 48.94
   },
   {
    "date": "2027-11-08",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.51
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-11-09",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.51
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-11-10",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.51
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-11-11",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.51
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-11-12",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.51
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-11-13",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.51
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-11-14",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 48.51
+   "nuc_avail_gw": 49.84
   },
   {
    "date": "2027-11-15",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.42
+   "nuc_avail_gw": 50.76
   },
   {
    "date": "2027-11-16",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.42
+   "nuc_avail_gw": 50.76
   },
   {
    "date": "2027-11-17",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.42
+   "nuc_avail_gw": 50.76
   },
   {
    "date": "2027-11-18",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 49.42
+   "nuc_avail_gw": 50.76
   },
   {
    "date": "2027-11-19",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.75
+   "nuc_avail_gw": 52.09
   },
   {
    "date": "2027-11-20",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.75
+   "nuc_avail_gw": 52.09
   },
   {
    "date": "2027-11-21",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 50.75
+   "nuc_avail_gw": 52.09
   },
   {
    "date": "2027-11-22",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 53.46
+   "nuc_avail_gw": 54.8
   },
   {
    "date": "2027-11-23",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.37
+   "nuc_avail_gw": 55.7
   },
   {
    "date": "2027-11-24",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 55.7
+   "nuc_avail_gw": 57.04
   },
   {
    "date": "2027-11-25",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 55.7
+   "nuc_avail_gw": 57.04
   },
   {
    "date": "2027-11-26",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 55.7
+   "nuc_avail_gw": 57.04
   },
   {
    "date": "2027-11-27",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 55.7
+   "nuc_avail_gw": 57.04
   },
   {
    "date": "2027-11-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 55.7
+   "nuc_avail_gw": 57.04
+  },
+  {
+   "date": "2027-11-29",
+   "src": {
+    "nuc_avail_gw": "ENTSO-E indisponibilités"
+   },
+   "nuc_avail_gw": 57.04
   }
  ],
  "load_outlook": {
   "week_ahead": [
-   {
-    "from": "2026-11-30",
-    "to": "2026-11-30",
-    "min_gw": 50.43,
-    "max_gw": 71.38
-   },
    {
     "from": "2026-12-01",
     "to": "2026-12-01",
@@ -4708,17 +4665,9 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-11-30T20:08:37Z",
+  "asof": "2026-12-01T01:14:21Z",
   "installed_gw": 62.99,
   "daily": [
-   {
-    "date": "2026-10-26",
-    "unav_planned_gw": 22.32,
-    "unav_forced_gw": 2.49,
-    "unav_gw": 24.81,
-    "avail_gw": 38.18,
-    "actual_gw": 36.9
-   },
    {
     "date": "2026-10-27",
     "unav_planned_gw": 21.38,
@@ -4761,74 +4710,74 @@
    },
    {
     "date": "2026-11-01",
-    "unav_planned_gw": 17.66,
+    "unav_planned_gw": 18.27,
     "unav_forced_gw": 1.82,
-    "unav_gw": 19.48,
-    "avail_gw": 43.51,
+    "unav_gw": 20.09,
+    "avail_gw": 42.9,
     "actual_gw": 41.7
    },
    {
     "date": "2026-11-02",
-    "unav_planned_gw": 17.66,
+    "unav_planned_gw": 18.63,
     "unav_forced_gw": 1.86,
-    "unav_gw": 19.52,
-    "avail_gw": 43.47,
+    "unav_gw": 20.48,
+    "avail_gw": 42.51,
     "actual_gw": 41.5
    },
    {
     "date": "2026-11-03",
-    "unav_planned_gw": 17.66,
+    "unav_planned_gw": 18.6,
     "unav_forced_gw": 2.17,
-    "unav_gw": 19.84,
-    "avail_gw": 43.16,
+    "unav_gw": 20.77,
+    "avail_gw": 42.22,
     "actual_gw": 41.4
    },
    {
     "date": "2026-11-04",
-    "unav_planned_gw": 17.66,
+    "unav_planned_gw": 18.66,
     "unav_forced_gw": 2.3,
-    "unav_gw": 19.96,
-    "avail_gw": 43.03,
+    "unav_gw": 20.96,
+    "avail_gw": 42.03,
     "actual_gw": 41.2
    },
    {
     "date": "2026-11-05",
-    "unav_planned_gw": 16.83,
-    "unav_forced_gw": 4.38,
-    "unav_gw": 21.21,
-    "avail_gw": 41.78,
+    "unav_planned_gw": 17.22,
+    "unav_forced_gw": 4.33,
+    "unav_gw": 21.55,
+    "avail_gw": 41.44,
     "actual_gw": 40.5
    },
    {
     "date": "2026-11-06",
-    "unav_planned_gw": 16.46,
+    "unav_planned_gw": 16.74,
     "unav_forced_gw": 2.6,
-    "unav_gw": 19.06,
-    "avail_gw": 43.93,
+    "unav_gw": 19.35,
+    "avail_gw": 43.64,
     "actual_gw": 42.3
    },
    {
     "date": "2026-11-07",
-    "unav_planned_gw": 19.89,
+    "unav_planned_gw": 20.18,
     "unav_forced_gw": 2.92,
-    "unav_gw": 22.81,
-    "avail_gw": 40.18,
+    "unav_gw": 23.1,
+    "avail_gw": 39.89,
     "actual_gw": 38.8
    },
    {
     "date": "2026-11-08",
-    "unav_planned_gw": 19.48,
+    "unav_planned_gw": 19.76,
     "unav_forced_gw": 2.96,
-    "unav_gw": 22.44,
-    "avail_gw": 40.55,
+    "unav_gw": 22.73,
+    "avail_gw": 40.26,
     "actual_gw": 39.4
    },
    {
     "date": "2026-11-09",
-    "unav_planned_gw": 18.99,
+    "unav_planned_gw": 19.11,
     "unav_forced_gw": 2.39,
-    "unav_gw": 21.38,
-    "avail_gw": 41.61,
+    "unav_gw": 21.49,
+    "avail_gw": 41.5,
     "actual_gw": 40.6
    },
    {
@@ -4994,16 +4943,17 @@
    {
     "date": "2026-11-30",
     "unav_planned_gw": 14.78,
-    "unav_forced_gw": 1.11,
-    "unav_gw": 15.89,
-    "avail_gw": 47.1
+    "unav_forced_gw": 1.12,
+    "unav_gw": 15.9,
+    "avail_gw": 47.09,
+    "actual_gw": 46.5
    },
    {
     "date": "2026-12-01",
     "unav_planned_gw": 15.04,
-    "unav_forced_gw": 0.0,
-    "unav_gw": 15.04,
-    "avail_gw": 47.95
+    "unav_forced_gw": 0.01,
+    "unav_gw": 15.06,
+    "avail_gw": 47.93
    },
    {
     "date": "2026-12-02",
@@ -5616,1928 +5566,1935 @@
    },
    {
     "date": "2027-02-27",
-    "unav_planned_gw": 9.16,
+    "unav_planned_gw": 10.98,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.16,
-    "avail_gw": 53.83
+    "unav_gw": 10.98,
+    "avail_gw": 52.01
    },
    {
     "date": "2027-02-28",
-    "unav_planned_gw": 9.16,
+    "unav_planned_gw": 10.98,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.16,
-    "avail_gw": 53.83
+    "unav_gw": 10.98,
+    "avail_gw": 52.01
    },
    {
     "date": "2027-03-01",
-    "unav_planned_gw": 9.16,
+    "unav_planned_gw": 10.98,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.16,
-    "avail_gw": 53.83
+    "unav_gw": 10.98,
+    "avail_gw": 52.01
    },
    {
     "date": "2027-03-02",
-    "unav_planned_gw": 9.16,
+    "unav_planned_gw": 10.98,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.16,
-    "avail_gw": 53.83
+    "unav_gw": 10.98,
+    "avail_gw": 52.01
    },
    {
     "date": "2027-03-03",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 10.07,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 10.07,
+    "avail_gw": 52.92
    },
    {
     "date": "2027-03-04",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 10.07,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 10.07,
+    "avail_gw": 52.92
    },
    {
     "date": "2027-03-05",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 10.07,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 10.07,
+    "avail_gw": 52.92
    },
    {
     "date": "2027-03-06",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-07",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-08",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-09",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-10",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-11",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-12",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-13",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-14",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-15",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-16",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-17",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-18",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-19",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-20",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-21",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-22",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-23",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-24",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-25",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-26",
-    "unav_planned_gw": 8.25,
+    "unav_planned_gw": 13.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.25,
-    "avail_gw": 54.74
+    "unav_gw": 13.38,
+    "avail_gw": 49.61
    },
    {
     "date": "2027-03-27",
-    "unav_planned_gw": 9.16,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.16,
-    "avail_gw": 53.83
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-03-28",
-    "unav_planned_gw": 9.16,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.16,
-    "avail_gw": 53.83
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-03-29",
-    "unav_planned_gw": 8.28,
+    "unav_planned_gw": 13.41,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.28,
-    "avail_gw": 54.72
+    "unav_gw": 13.41,
+    "avail_gw": 49.58
    },
    {
     "date": "2027-03-30",
-    "unav_planned_gw": 8.28,
+    "unav_planned_gw": 13.41,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.28,
-    "avail_gw": 54.72
+    "unav_gw": 13.41,
+    "avail_gw": 49.58
    },
    {
     "date": "2027-03-31",
-    "unav_planned_gw": 8.28,
+    "unav_planned_gw": 13.41,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.28,
-    "avail_gw": 54.72
+    "unav_gw": 13.41,
+    "avail_gw": 49.58
    },
    {
     "date": "2027-04-01",
-    "unav_planned_gw": 8.28,
+    "unav_planned_gw": 13.41,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.28,
-    "avail_gw": 54.72
+    "unav_gw": 13.41,
+    "avail_gw": 49.58
    },
    {
     "date": "2027-04-02",
-    "unav_planned_gw": 8.28,
+    "unav_planned_gw": 13.41,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.28,
-    "avail_gw": 54.72
+    "unav_gw": 13.41,
+    "avail_gw": 49.58
    },
    {
     "date": "2027-04-03",
-    "unav_planned_gw": 11.41,
+    "unav_planned_gw": 16.55,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.41,
-    "avail_gw": 51.58
+    "unav_gw": 16.55,
+    "avail_gw": 46.45
    },
    {
     "date": "2027-04-04",
-    "unav_planned_gw": 10.07,
+    "unav_planned_gw": 15.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.07,
-    "avail_gw": 52.92
+    "unav_gw": 15.21,
+    "avail_gw": 47.78
    },
    {
     "date": "2027-04-05",
-    "unav_planned_gw": 10.07,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.07,
-    "avail_gw": 52.92
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-06",
-    "unav_planned_gw": 10.07,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.07,
-    "avail_gw": 52.92
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-07",
-    "unav_planned_gw": 10.07,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.07,
-    "avail_gw": 52.92
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-08",
-    "unav_planned_gw": 10.07,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.07,
-    "avail_gw": 52.92
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-09",
-    "unav_planned_gw": 10.07,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.07,
-    "avail_gw": 52.92
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-10",
-    "unav_planned_gw": 10.98,
+    "unav_planned_gw": 15.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.98,
-    "avail_gw": 52.01
+    "unav_gw": 15.21,
+    "avail_gw": 47.78
    },
    {
     "date": "2027-04-11",
-    "unav_planned_gw": 10.98,
+    "unav_planned_gw": 15.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.98,
-    "avail_gw": 52.01
+    "unav_gw": 15.21,
+    "avail_gw": 47.78
    },
    {
     "date": "2027-04-12",
-    "unav_planned_gw": 10.98,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.98,
-    "avail_gw": 52.01
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-13",
-    "unav_planned_gw": 10.98,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.98,
-    "avail_gw": 52.01
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-14",
-    "unav_planned_gw": 10.98,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.98,
-    "avail_gw": 52.01
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-15",
-    "unav_planned_gw": 10.98,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.98,
-    "avail_gw": 52.01
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-16",
-    "unav_planned_gw": 10.98,
+    "unav_planned_gw": 14.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.98,
-    "avail_gw": 52.01
+    "unav_gw": 14.3,
+    "avail_gw": 48.69
    },
    {
     "date": "2027-04-17",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-18",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-19",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-20",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-21",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-22",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-23",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-24",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-25",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-26",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-27",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-28",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-29",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-04-30",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-05-01",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-05-02",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 15.19,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 15.19,
+    "avail_gw": 47.8
    },
    {
     "date": "2027-05-03",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-04",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-05",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-06",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-07",
-    "unav_planned_gw": 11.87,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.87,
-    "avail_gw": 51.12
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-08",
-    "unav_planned_gw": 13.2,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.2,
-    "avail_gw": 49.8
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-09",
-    "unav_planned_gw": 13.2,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.2,
-    "avail_gw": 49.8
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-10",
-    "unav_planned_gw": 13.2,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.2,
-    "avail_gw": 49.8
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-11",
-    "unav_planned_gw": 13.2,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.2,
-    "avail_gw": 49.8
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-12",
-    "unav_planned_gw": 13.2,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.2,
-    "avail_gw": 49.8
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-13",
-    "unav_planned_gw": 13.2,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.2,
-    "avail_gw": 49.8
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-14",
-    "unav_planned_gw": 13.2,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.2,
-    "avail_gw": 49.8
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-15",
-    "unav_planned_gw": 14.7,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.7,
-    "avail_gw": 48.3
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-16",
-    "unav_planned_gw": 14.7,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.7,
-    "avail_gw": 48.3
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-17",
-    "unav_planned_gw": 14.7,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.7,
-    "avail_gw": 48.3
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-18",
-    "unav_planned_gw": 14.7,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.7,
-    "avail_gw": 48.3
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-19",
-    "unav_planned_gw": 14.7,
+    "unav_planned_gw": 14.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.7,
-    "avail_gw": 48.3
+    "unav_gw": 14.28,
+    "avail_gw": 48.72
    },
    {
     "date": "2027-05-20",
-    "unav_planned_gw": 13.78,
+    "unav_planned_gw": 13.36,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.78,
-    "avail_gw": 49.21
+    "unav_gw": 13.36,
+    "avail_gw": 49.63
    },
    {
     "date": "2027-05-21",
-    "unav_planned_gw": 13.78,
+    "unav_planned_gw": 13.36,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.78,
-    "avail_gw": 49.21
+    "unav_gw": 13.36,
+    "avail_gw": 49.63
    },
    {
     "date": "2027-05-22",
-    "unav_planned_gw": 16.03,
+    "unav_planned_gw": 13.36,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.03,
-    "avail_gw": 46.96
+    "unav_gw": 13.36,
+    "avail_gw": 49.63
    },
    {
     "date": "2027-05-23",
-    "unav_planned_gw": 16.03,
+    "unav_planned_gw": 13.36,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.03,
-    "avail_gw": 46.96
+    "unav_gw": 13.36,
+    "avail_gw": 49.63
    },
    {
     "date": "2027-05-24",
-    "unav_planned_gw": 16.03,
+    "unav_planned_gw": 13.36,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.03,
-    "avail_gw": 46.96
+    "unav_gw": 13.36,
+    "avail_gw": 49.63
    },
    {
     "date": "2027-05-25",
-    "unav_planned_gw": 16.03,
+    "unav_planned_gw": 13.36,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.03,
-    "avail_gw": 46.96
+    "unav_gw": 13.36,
+    "avail_gw": 49.63
    },
    {
     "date": "2027-05-26",
-    "unav_planned_gw": 16.03,
+    "unav_planned_gw": 13.36,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.03,
-    "avail_gw": 46.96
+    "unav_gw": 13.36,
+    "avail_gw": 49.63
    },
    {
     "date": "2027-05-27",
-    "unav_planned_gw": 16.03,
+    "unav_planned_gw": 13.36,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.03,
-    "avail_gw": 46.96
+    "unav_gw": 13.36,
+    "avail_gw": 49.63
    },
    {
     "date": "2027-05-28",
-    "unav_planned_gw": 15.15,
+    "unav_planned_gw": 12.48,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.15,
-    "avail_gw": 47.84
+    "unav_gw": 12.48,
+    "avail_gw": 50.51
    },
    {
     "date": "2027-05-29",
-    "unav_planned_gw": 15.15,
+    "unav_planned_gw": 12.48,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.15,
-    "avail_gw": 47.84
+    "unav_gw": 12.48,
+    "avail_gw": 50.51
    },
    {
     "date": "2027-05-30",
-    "unav_planned_gw": 15.15,
+    "unav_planned_gw": 12.48,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.15,
-    "avail_gw": 47.84
+    "unav_gw": 12.48,
+    "avail_gw": 50.51
    },
    {
     "date": "2027-05-31",
-    "unav_planned_gw": 15.15,
+    "unav_planned_gw": 12.48,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.15,
-    "avail_gw": 47.84
+    "unav_gw": 12.48,
+    "avail_gw": 50.51
    },
    {
     "date": "2027-06-01",
-    "unav_planned_gw": 15.15,
+    "unav_planned_gw": 12.48,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.15,
-    "avail_gw": 47.84
+    "unav_gw": 12.48,
+    "avail_gw": 50.51
    },
    {
     "date": "2027-06-02",
-    "unav_planned_gw": 15.15,
+    "unav_planned_gw": 12.48,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.15,
-    "avail_gw": 47.84
+    "unav_gw": 12.48,
+    "avail_gw": 50.51
    },
    {
     "date": "2027-06-03",
-    "unav_planned_gw": 15.15,
+    "unav_planned_gw": 12.48,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.15,
-    "avail_gw": 47.84
+    "unav_gw": 12.48,
+    "avail_gw": 50.51
    },
    {
     "date": "2027-06-04",
-    "unav_planned_gw": 15.15,
+    "unav_planned_gw": 12.48,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.15,
-    "avail_gw": 47.84
+    "unav_gw": 12.48,
+    "avail_gw": 50.51
    },
    {
     "date": "2027-06-05",
-    "unav_planned_gw": 17.34,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.34,
-    "avail_gw": 45.65
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-06-06",
-    "unav_planned_gw": 17.34,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.34,
-    "avail_gw": 45.65
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-06-07",
-    "unav_planned_gw": 17.34,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.34,
-    "avail_gw": 45.65
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-06-08",
-    "unav_planned_gw": 17.34,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.34,
-    "avail_gw": 45.65
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-06-09",
-    "unav_planned_gw": 17.34,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.34,
-    "avail_gw": 45.65
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-06-10",
-    "unav_planned_gw": 17.34,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.34,
-    "avail_gw": 45.65
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-06-11",
-    "unav_planned_gw": 17.34,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.34,
-    "avail_gw": 45.65
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-06-12",
-    "unav_planned_gw": 18.65,
+    "unav_planned_gw": 13.57,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.65,
-    "avail_gw": 44.34
+    "unav_gw": 13.57,
+    "avail_gw": 49.42
    },
    {
     "date": "2027-06-13",
-    "unav_planned_gw": 18.65,
+    "unav_planned_gw": 13.57,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.65,
-    "avail_gw": 44.34
+    "unav_gw": 13.57,
+    "avail_gw": 49.42
    },
    {
     "date": "2027-06-14",
-    "unav_planned_gw": 18.65,
+    "unav_planned_gw": 13.57,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.65,
-    "avail_gw": 44.34
+    "unav_gw": 13.57,
+    "avail_gw": 49.42
    },
    {
     "date": "2027-06-15",
-    "unav_planned_gw": 18.65,
+    "unav_planned_gw": 13.57,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.65,
-    "avail_gw": 44.34
+    "unav_gw": 13.57,
+    "avail_gw": 49.42
    },
    {
     "date": "2027-06-16",
-    "unav_planned_gw": 18.59,
+    "unav_planned_gw": 13.52,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.59,
-    "avail_gw": 44.4
+    "unav_gw": 13.52,
+    "avail_gw": 49.47
    },
    {
     "date": "2027-06-17",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-18",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-19",
-    "unav_planned_gw": 18.23,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.23,
-    "avail_gw": 44.76
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-06-20",
-    "unav_planned_gw": 18.23,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.23,
-    "avail_gw": 44.76
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-06-21",
-    "unav_planned_gw": 18.23,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.23,
-    "avail_gw": 44.76
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-06-22",
-    "unav_planned_gw": 18.23,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 18.23,
-    "avail_gw": 44.76
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-06-23",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-24",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-25",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-26",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-27",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-28",
-    "unav_planned_gw": 16.4,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.4,
-    "avail_gw": 46.59
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-29",
-    "unav_planned_gw": 16.4,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.4,
-    "avail_gw": 46.59
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-06-30",
-    "unav_planned_gw": 16.4,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.4,
-    "avail_gw": 46.59
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-07-01",
-    "unav_planned_gw": 16.4,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.4,
-    "avail_gw": 46.59
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-07-02",
-    "unav_planned_gw": 16.4,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.4,
-    "avail_gw": 46.59
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-07-03",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-04",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-05",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-06",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-07",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-08",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-07-09",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 12.27,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 12.27,
+    "avail_gw": 50.73
    },
    {
     "date": "2027-07-10",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-11",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-12",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-13",
-    "unav_planned_gw": 17.32,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.32,
-    "avail_gw": 45.67
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-14",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-15",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-16",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-17",
-    "unav_planned_gw": 17.31,
+    "unav_planned_gw": 14.06,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.31,
-    "avail_gw": 45.68
+    "unav_gw": 14.06,
+    "avail_gw": 48.93
    },
    {
     "date": "2027-07-18",
-    "unav_planned_gw": 17.31,
+    "unav_planned_gw": 14.06,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.31,
-    "avail_gw": 45.68
+    "unav_gw": 14.06,
+    "avail_gw": 48.93
    },
    {
     "date": "2027-07-19",
-    "unav_planned_gw": 17.31,
+    "unav_planned_gw": 14.06,
     "unav_forced_gw": 0.0,
-    "unav_gw": 17.31,
-    "avail_gw": 45.68
+    "unav_gw": 14.06,
+    "avail_gw": 48.93
    },
    {
     "date": "2027-07-20",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-21",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-22",
-    "unav_planned_gw": 15.49,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.49,
-    "avail_gw": 47.5
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-07-23",
-    "unav_planned_gw": 15.49,
+    "unav_planned_gw": 12.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.49,
-    "avail_gw": 47.5
+    "unav_gw": 12.24,
+    "avail_gw": 50.75
    },
    {
     "date": "2027-07-24",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-25",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-26",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-27",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-28",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-29",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-30",
-    "unav_planned_gw": 16.41,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.41,
-    "avail_gw": 46.59
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-07-31",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-01",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-02",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-03",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-04",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-05",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-06",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-07",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-08",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-09",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-10",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-11",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-12",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-13",
-    "unav_planned_gw": 16.43,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 16.43,
-    "avail_gw": 46.56
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-14",
-    "unav_planned_gw": 14.93,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.93,
-    "avail_gw": 48.06
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-15",
-    "unav_planned_gw": 14.93,
+    "unav_planned_gw": 13.18,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.93,
-    "avail_gw": 48.06
+    "unav_gw": 13.18,
+    "avail_gw": 49.81
    },
    {
     "date": "2027-08-16",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 11.88,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 11.88,
+    "avail_gw": 51.12
    },
    {
     "date": "2027-08-17",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 11.88,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 11.88,
+    "avail_gw": 51.12
    },
    {
     "date": "2027-08-18",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 11.88,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 11.88,
+    "avail_gw": 51.12
    },
    {
     "date": "2027-08-19",
-    "unav_planned_gw": 12.29,
+    "unav_planned_gw": 11.88,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.29,
-    "avail_gw": 50.7
+    "unav_gw": 11.88,
+    "avail_gw": 51.12
    },
    {
     "date": "2027-08-20",
-    "unav_planned_gw": 12.29,
+    "unav_planned_gw": 11.88,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.29,
-    "avail_gw": 50.7
+    "unav_gw": 11.88,
+    "avail_gw": 51.12
    },
    {
     "date": "2027-08-21",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 13.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 13.21,
+    "avail_gw": 49.79
    },
    {
     "date": "2027-08-22",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 13.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 13.21,
+    "avail_gw": 49.79
    },
    {
     "date": "2027-08-23",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 13.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 13.21,
+    "avail_gw": 49.79
    },
    {
     "date": "2027-08-24",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 13.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 13.21,
+    "avail_gw": 49.79
    },
    {
     "date": "2027-08-25",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 13.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 13.21,
+    "avail_gw": 49.79
    },
    {
     "date": "2027-08-26",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 13.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 13.21,
+    "avail_gw": 49.79
    },
    {
     "date": "2027-08-27",
-    "unav_planned_gw": 13.62,
+    "unav_planned_gw": 13.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.62,
-    "avail_gw": 49.37
+    "unav_gw": 13.21,
+    "avail_gw": 49.79
    },
    {
     "date": "2027-08-28",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-08-29",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-08-30",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-08-31",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-09-01",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-09-02",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-09-03",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-09-04",
-    "unav_planned_gw": 15.45,
+    "unav_planned_gw": 15.03,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.45,
-    "avail_gw": 47.54
+    "unav_gw": 15.03,
+    "avail_gw": 47.96
    },
    {
     "date": "2027-09-05",
-    "unav_planned_gw": 15.45,
+    "unav_planned_gw": 15.03,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.45,
-    "avail_gw": 47.54
+    "unav_gw": 15.03,
+    "avail_gw": 47.96
    },
    {
     "date": "2027-09-06",
-    "unav_planned_gw": 15.45,
+    "unav_planned_gw": 15.03,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.45,
-    "avail_gw": 47.54
+    "unav_gw": 15.03,
+    "avail_gw": 47.96
    },
    {
     "date": "2027-09-07",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-09-08",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-09-09",
-    "unav_planned_gw": 14.54,
+    "unav_planned_gw": 14.12,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_gw": 14.12,
+    "avail_gw": 48.87
    },
    {
     "date": "2027-09-10",
-    "unav_planned_gw": 13.66,
+    "unav_planned_gw": 13.24,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.66,
-    "avail_gw": 49.33
+    "unav_gw": 13.24,
+    "avail_gw": 49.75
    },
    {
     "date": "2027-09-11",
-    "unav_planned_gw": 12.06,
+    "unav_planned_gw": 11.64,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.06,
-    "avail_gw": 50.93
+    "unav_gw": 11.64,
+    "avail_gw": 51.35
    },
    {
     "date": "2027-09-12",
-    "unav_planned_gw": 12.06,
+    "unav_planned_gw": 11.64,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.06,
-    "avail_gw": 50.93
+    "unav_gw": 11.64,
+    "avail_gw": 51.35
    },
    {
     "date": "2027-09-13",
-    "unav_planned_gw": 10.75,
+    "unav_planned_gw": 10.33,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.75,
-    "avail_gw": 52.24
+    "unav_gw": 10.33,
+    "avail_gw": 52.66
    },
    {
     "date": "2027-09-14",
-    "unav_planned_gw": 10.75,
+    "unav_planned_gw": 10.33,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.75,
-    "avail_gw": 52.24
+    "unav_gw": 10.33,
+    "avail_gw": 52.66
    },
    {
     "date": "2027-09-15",
-    "unav_planned_gw": 10.75,
+    "unav_planned_gw": 10.33,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.75,
-    "avail_gw": 52.24
+    "unav_gw": 10.33,
+    "avail_gw": 52.66
    },
    {
     "date": "2027-09-16",
-    "unav_planned_gw": 10.75,
+    "unav_planned_gw": 10.33,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.75,
-    "avail_gw": 52.24
+    "unav_gw": 10.33,
+    "avail_gw": 52.66
    },
    {
     "date": "2027-09-17",
-    "unav_planned_gw": 10.75,
+    "unav_planned_gw": 10.33,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.75,
-    "avail_gw": 52.24
+    "unav_gw": 10.33,
+    "avail_gw": 52.66
    },
    {
     "date": "2027-09-18",
-    "unav_planned_gw": 12.08,
+    "unav_planned_gw": 11.66,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.08,
-    "avail_gw": 50.91
+    "unav_gw": 11.66,
+    "avail_gw": 51.33
    },
    {
     "date": "2027-09-19",
-    "unav_planned_gw": 12.08,
+    "unav_planned_gw": 11.66,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.08,
-    "avail_gw": 50.91
+    "unav_gw": 11.66,
+    "avail_gw": 51.33
    },
    {
     "date": "2027-09-20",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-21",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-22",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-23",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-24",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-25",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-26",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-27",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-28",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-29",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-09-30",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-10-01",
-    "unav_planned_gw": 10.77,
+    "unav_planned_gw": 10.35,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.77,
-    "avail_gw": 52.22
+    "unav_gw": 10.35,
+    "avail_gw": 52.64
    },
    {
     "date": "2027-10-02",
-    "unav_planned_gw": 11.26,
+    "unav_planned_gw": 10.84,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.26,
-    "avail_gw": 51.73
+    "unav_gw": 10.84,
+    "avail_gw": 52.16
    },
    {
     "date": "2027-10-03",
-    "unav_planned_gw": 11.26,
+    "unav_planned_gw": 10.84,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.26,
-    "avail_gw": 51.73
+    "unav_gw": 10.84,
+    "avail_gw": 52.16
    },
    {
     "date": "2027-10-04",
-    "unav_planned_gw": 10.34,
+    "unav_planned_gw": 9.92,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.34,
-    "avail_gw": 52.65
+    "unav_gw": 9.92,
+    "avail_gw": 53.07
    },
    {
     "date": "2027-10-05",
-    "unav_planned_gw": 9.44,
+    "unav_planned_gw": 9.02,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.44,
-    "avail_gw": 53.55
+    "unav_gw": 9.02,
+    "avail_gw": 53.98
    },
    {
     "date": "2027-10-06",
-    "unav_planned_gw": 8.52,
+    "unav_planned_gw": 8.1,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.52,
-    "avail_gw": 54.47
+    "unav_gw": 8.1,
+    "avail_gw": 54.89
    },
    {
     "date": "2027-10-07",
-    "unav_planned_gw": 8.52,
+    "unav_planned_gw": 8.1,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.52,
-    "avail_gw": 54.47
+    "unav_gw": 8.1,
+    "avail_gw": 54.89
    },
    {
     "date": "2027-10-08",
-    "unav_planned_gw": 8.52,
+    "unav_planned_gw": 8.1,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.52,
-    "avail_gw": 54.47
+    "unav_gw": 8.1,
+    "avail_gw": 54.89
    },
    {
     "date": "2027-10-09",
-    "unav_planned_gw": 12.27,
+    "unav_planned_gw": 11.85,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.27,
-    "avail_gw": 50.73
+    "unav_gw": 11.85,
+    "avail_gw": 51.15
    },
    {
     "date": "2027-10-10",
-    "unav_planned_gw": 12.27,
+    "unav_planned_gw": 11.85,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.27,
-    "avail_gw": 50.73
+    "unav_gw": 11.85,
+    "avail_gw": 51.15
    },
    {
     "date": "2027-10-11",
-    "unav_planned_gw": 12.27,
+    "unav_planned_gw": 11.85,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.27,
-    "avail_gw": 50.73
+    "unav_gw": 11.85,
+    "avail_gw": 51.15
    },
    {
     "date": "2027-10-12",
-    "unav_planned_gw": 12.27,
+    "unav_planned_gw": 11.85,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.27,
-    "avail_gw": 50.73
+    "unav_gw": 11.85,
+    "avail_gw": 51.15
    },
    {
     "date": "2027-10-13",
-    "unav_planned_gw": 12.27,
+    "unav_planned_gw": 11.85,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.27,
-    "avail_gw": 50.73
+    "unav_gw": 11.85,
+    "avail_gw": 51.15
    },
    {
     "date": "2027-10-14",
-    "unav_planned_gw": 12.27,
+    "unav_planned_gw": 11.85,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.27,
-    "avail_gw": 50.73
+    "unav_gw": 11.85,
+    "avail_gw": 51.15
    },
    {
     "date": "2027-10-15",
-    "unav_planned_gw": 11.36,
+    "unav_planned_gw": 10.94,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.36,
-    "avail_gw": 51.64
+    "unav_gw": 10.94,
+    "avail_gw": 52.05
    },
    {
     "date": "2027-10-16",
-    "unav_planned_gw": 14.06,
+    "unav_planned_gw": 13.64,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.06,
-    "avail_gw": 48.93
+    "unav_gw": 13.64,
+    "avail_gw": 49.34
    },
    {
     "date": "2027-10-17",
-    "unav_planned_gw": 14.06,
+    "unav_planned_gw": 13.64,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.06,
-    "avail_gw": 48.93
+    "unav_gw": 13.64,
+    "avail_gw": 49.34
    },
    {
     "date": "2027-10-18",
-    "unav_planned_gw": 14.06,
+    "unav_planned_gw": 13.64,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.06,
-    "avail_gw": 48.93
+    "unav_gw": 13.64,
+    "avail_gw": 49.34
    },
    {
     "date": "2027-10-19",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-20",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-21",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-22",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-23",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-24",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-25",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-26",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-27",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-28",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-29",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 12.76,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 12.76,
+    "avail_gw": 50.23
    },
    {
     "date": "2027-10-30",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.97,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.97,
+    "avail_gw": 48.02
    },
    {
     "date": "2027-10-31",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.97,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.97,
+    "avail_gw": 48.02
    },
    {
     "date": "2027-11-01",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.05,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.05,
+    "avail_gw": 48.94
    },
    {
     "date": "2027-11-02",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.05,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.05,
+    "avail_gw": 48.94
    },
    {
     "date": "2027-11-03",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.05,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.05,
+    "avail_gw": 48.94
    },
    {
     "date": "2027-11-04",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.05,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.05,
+    "avail_gw": 48.94
    },
    {
     "date": "2027-11-05",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.05,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.05,
+    "avail_gw": 48.94
    },
    {
     "date": "2027-11-06",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.05,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.05,
+    "avail_gw": 48.94
    },
    {
     "date": "2027-11-07",
-    "unav_planned_gw": 15.39,
+    "unav_planned_gw": 14.05,
     "unav_forced_gw": 0.0,
-    "unav_gw": 15.39,
-    "avail_gw": 47.6
+    "unav_gw": 14.05,
+    "avail_gw": 48.94
    },
    {
     "date": "2027-11-08",
-    "unav_planned_gw": 14.48,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.48,
-    "avail_gw": 48.51
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-11-09",
-    "unav_planned_gw": 14.48,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.48,
-    "avail_gw": 48.51
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-11-10",
-    "unav_planned_gw": 14.48,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.48,
-    "avail_gw": 48.51
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-11-11",
-    "unav_planned_gw": 14.48,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.48,
-    "avail_gw": 48.51
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-11-12",
-    "unav_planned_gw": 14.48,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.48,
-    "avail_gw": 48.51
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-11-13",
-    "unav_planned_gw": 14.48,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.48,
-    "avail_gw": 48.51
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-11-14",
-    "unav_planned_gw": 14.48,
+    "unav_planned_gw": 13.15,
     "unav_forced_gw": 0.0,
-    "unav_gw": 14.48,
-    "avail_gw": 48.51
+    "unav_gw": 13.15,
+    "avail_gw": 49.84
    },
    {
     "date": "2027-11-15",
-    "unav_planned_gw": 13.57,
+    "unav_planned_gw": 12.23,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.57,
-    "avail_gw": 49.42
+    "unav_gw": 12.23,
+    "avail_gw": 50.76
    },
    {
     "date": "2027-11-16",
-    "unav_planned_gw": 13.57,
+    "unav_planned_gw": 12.23,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.57,
-    "avail_gw": 49.42
+    "unav_gw": 12.23,
+    "avail_gw": 50.76
    },
    {
     "date": "2027-11-17",
-    "unav_planned_gw": 13.57,
+    "unav_planned_gw": 12.23,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.57,
-    "avail_gw": 49.42
+    "unav_gw": 12.23,
+    "avail_gw": 50.76
    },
    {
     "date": "2027-11-18",
-    "unav_planned_gw": 13.57,
+    "unav_planned_gw": 12.23,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.57,
-    "avail_gw": 49.42
+    "unav_gw": 12.23,
+    "avail_gw": 50.76
    },
    {
     "date": "2027-11-19",
-    "unav_planned_gw": 12.24,
+    "unav_planned_gw": 10.9,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.24,
-    "avail_gw": 50.75
+    "unav_gw": 10.9,
+    "avail_gw": 52.09
    },
    {
     "date": "2027-11-20",
-    "unav_planned_gw": 12.24,
+    "unav_planned_gw": 10.9,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.24,
-    "avail_gw": 50.75
+    "unav_gw": 10.9,
+    "avail_gw": 52.09
    },
    {
     "date": "2027-11-21",
-    "unav_planned_gw": 12.24,
+    "unav_planned_gw": 10.9,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.24,
-    "avail_gw": 50.75
+    "unav_gw": 10.9,
+    "avail_gw": 52.09
    },
    {
     "date": "2027-11-22",
-    "unav_planned_gw": 9.53,
+    "unav_planned_gw": 8.2,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.53,
-    "avail_gw": 53.46
+    "unav_gw": 8.2,
+    "avail_gw": 54.8
    },
    {
     "date": "2027-11-23",
-    "unav_planned_gw": 8.62,
+    "unav_planned_gw": 7.29,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.62,
-    "avail_gw": 54.37
+    "unav_gw": 7.29,
+    "avail_gw": 55.7
    },
    {
     "date": "2027-11-24",
-    "unav_planned_gw": 7.29,
+    "unav_planned_gw": 5.96,
     "unav_forced_gw": 0.0,
-    "unav_gw": 7.29,
-    "avail_gw": 55.7
+    "unav_gw": 5.96,
+    "avail_gw": 57.04
    },
    {
     "date": "2027-11-25",
-    "unav_planned_gw": 7.29,
+    "unav_planned_gw": 5.96,
     "unav_forced_gw": 0.0,
-    "unav_gw": 7.29,
-    "avail_gw": 55.7
+    "unav_gw": 5.96,
+    "avail_gw": 57.04
    },
    {
     "date": "2027-11-26",
-    "unav_planned_gw": 7.29,
+    "unav_planned_gw": 5.96,
     "unav_forced_gw": 0.0,
-    "unav_gw": 7.29,
-    "avail_gw": 55.7
+    "unav_gw": 5.96,
+    "avail_gw": 57.04
    },
    {
     "date": "2027-11-27",
-    "unav_planned_gw": 7.29,
+    "unav_planned_gw": 5.96,
     "unav_forced_gw": 0.0,
-    "unav_gw": 7.29,
-    "avail_gw": 55.7
+    "unav_gw": 5.96,
+    "avail_gw": 57.04
    },
    {
     "date": "2027-11-28",
-    "unav_planned_gw": 7.29,
+    "unav_planned_gw": 5.96,
     "unav_forced_gw": 0.0,
-    "unav_gw": 7.29,
-    "avail_gw": 55.7
+    "unav_gw": 5.96,
+    "avail_gw": 57.04
+   },
+   {
+    "date": "2027-11-29",
+    "unav_planned_gw": 5.96,
+    "unav_forced_gw": 0.0,
+    "unav_gw": 5.96,
+    "avail_gw": 57.04
    }
   ],
   "outages": [
@@ -7742,6 +7699,56 @@
     "reason": null
    },
    {
+    "unit": "CHINON 4",
+    "type": "planned",
+    "unav_mw": 905,
+    "nominal_mw": 905,
+    "start": "2027-02-27T00:00",
+    "end": "2027-04-05T00:00",
+    "ongoing": false,
+    "reason": null
+   },
+   {
+    "unit": "CRUAS 2",
+    "type": "planned",
+    "unav_mw": 915,
+    "nominal_mw": 915,
+    "start": "2027-02-27T00:00",
+    "end": "2027-11-01T00:00",
+    "ongoing": false,
+    "reason": null
+   },
+   {
+    "unit": "BLAYAIS 3",
+    "type": "planned",
+    "unav_mw": 910,
+    "nominal_mw": 910,
+    "start": "2027-03-06T00:00",
+    "end": "2027-04-12T00:00",
+    "ongoing": false,
+    "reason": null
+   },
+   {
+    "unit": "CIVAUX 1",
+    "type": "planned",
+    "unav_mw": 1495,
+    "nominal_mw": 1495,
+    "start": "2027-03-06T00:00",
+    "end": "2027-06-05T00:00",
+    "ongoing": false,
+    "reason": null
+   },
+   {
+    "unit": "GRAVELINES 2",
+    "type": "planned",
+    "unav_mw": 910,
+    "nominal_mw": 910,
+    "start": "2027-03-06T00:00",
+    "end": "2027-06-05T00:00",
+    "ongoing": false,
+    "reason": null
+   },
+   {
     "unit": "CRUAS 3",
     "type": "planned",
     "unav_mw": 915,
@@ -7808,56 +7815,6 @@
     "nominal_mw": 1310,
     "start": "2027-04-17T00:00",
     "end": "2027-07-31T00:00",
-    "ongoing": false,
-    "reason": null
-   },
-   {
-    "unit": "GRAVELINES 6",
-    "type": "planned",
-    "unav_mw": 910,
-    "nominal_mw": 910,
-    "start": "2027-04-24T00:00",
-    "end": "2027-07-14T00:00",
-    "ongoing": false,
-    "reason": null
-   },
-   {
-    "unit": "PENLY 1",
-    "type": "planned",
-    "unav_mw": 1330,
-    "nominal_mw": 1330,
-    "start": "2027-05-08T00:00",
-    "end": "2027-08-19T00:00",
-    "ongoing": false,
-    "reason": null
-   },
-   {
-    "unit": "CHOOZ 1",
-    "type": "planned",
-    "unav_mw": 1500,
-    "nominal_mw": 1500,
-    "start": "2027-05-15T00:00",
-    "end": "2027-08-14T00:00",
-    "ongoing": false,
-    "reason": null
-   },
-   {
-    "unit": "ST ALBAN 1",
-    "type": "planned",
-    "unav_mw": 1335,
-    "nominal_mw": 1335,
-    "start": "2027-05-22T00:00",
-    "end": "2027-12-11T00:00",
-    "ongoing": false,
-    "reason": null
-   },
-   {
-    "unit": "TRICASTIN 4",
-    "type": "planned",
-    "unav_mw": 915,
-    "nominal_mw": 915,
-    "start": "2027-05-22T00:00",
-    "end": "2027-06-28T00:00",
     "ongoing": false,
     "reason": null
    },
@@ -8094,7 +8051,7 @@
   ],
   "n_units": 56,
   "horizon_end": "2028-07-21",
-  "window_end": "2027-11-29",
+  "window_end": "2027-11-30",
   "source": "ENTSO-E Transparency Platform, indisponibilités des unités de production (données RTE/EDF)"
  },
  "sources": {},
@@ -8330,7 +8287,7 @@
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "19 jours"
+   "msg": "15 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -8395,7 +8352,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1758 messages, 192 séries nucléaires"
+   "msg": "1733 messages, 196 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8410,7 +8367,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "11 séances lues, 488 au total"
+   "msg": "12 séances lues, 488 au total"
   }
  ],
  "diag": {
@@ -8438,16 +8395,16 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 79,
+      "n": 40,
       "first": [
        "0",
-       "67.506",
-       "227.68079"
+       "39.99559",
+       "171.5434"
       ],
-      "max": 8312.56445
+      "max": 5749.92383
      }
     ]
    },
@@ -8459,14 +8416,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "543.76001",
-       "536.13",
-       "528.52002"
+       "1169.46008",
+       "1198.19006",
+       "1226.93994"
       ],
       "max": 1318.85999
      }
@@ -8480,14 +8437,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "3136.37988",
-       "3150.91992",
-       "3165.87988"
+       "5109.79004",
+       "5049.3999",
+       "4989.02002"
       ],
       "max": 6014.11035
      }
@@ -8503,16 +8460,16 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 79,
+      "n": 40,
       "first": [
        "0",
-       "70.427",
-       "241.12729"
+       "39.99559",
+       "171.5434"
       ],
-      "max": 8452.66602
+      "max": 5749.92383
      }
     ]
    },
@@ -8524,14 +8481,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "534.81",
-       "527.54004",
-       "520.28998"
+       "1180.90002",
+       "1208.81006",
+       "1236.71997"
       ],
       "max": 1320.57996
      }
@@ -8545,14 +8502,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "3101.56006",
-       "3118.1499",
-       "3135.1499"
+       "5063.34033",
+       "5004.33008",
+       "4945.33984"
       ],
       "max": 5999.93018
      }
@@ -8568,16 +8525,16 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 79,
+      "n": 40,
       "first": [
        "0",
-       "70.427",
-       "241.12729"
+       "39.99559",
+       "171.5434"
       ],
-      "max": 8236.12695
+      "max": 5749.92383
      }
     ]
    },
@@ -8589,14 +8546,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "534.81",
-       "527.54004",
-       "520.28998"
+       "1180.90002",
+       "1208.81006",
+       "1236.71997"
       ],
       "max": 1320.57996
      }
@@ -8610,14 +8567,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-11-29T23:00Z",
+      "start": "2026-11-30T23:00Z",
       "end": "2026-12-01T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "3101.56006",
-       "3118.1499",
-       "3135.1499"
+       "5063.34033",
+       "5004.33008",
+       "4945.33984"
       ],
       "max": 5999.93018
      }
