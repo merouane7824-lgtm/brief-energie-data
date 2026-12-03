@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:31:42Z",
+ "generated_at": "2026-12-03T08:21:30Z",
  "today": "2026-12-03",
  "series": {
   "2026-10-29": {
@@ -1679,7 +1679,7 @@
    "cons_gw": 64.29,
    "cons_min_gw": 55.06,
    "cons_max_gw": 72.95,
-   "nuc_avail_gw": 49.05
+   "nuc_avail_gw": 49.07
   },
   {
    "date": "2026-12-05",
@@ -1691,8 +1691,8 @@
    },
    "cons_min_gw": 55.54,
    "cons_max_gw": 68.98,
-   "cons_gw": 61.06,
-   "nuc_avail_gw": 49.78
+   "cons_gw": 61.15,
+   "nuc_avail_gw": 49.69
   },
   {
    "date": "2026-12-06",
@@ -4695,7 +4695,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-03T05:31:42Z",
+  "asof": "2026-12-03T08:21:30Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -4987,17 +4987,17 @@
    },
    {
     "date": "2026-12-04",
-    "unav_planned_gw": 13.94,
+    "unav_planned_gw": 13.92,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.94,
-    "avail_gw": 49.05
+    "unav_gw": 13.92,
+    "avail_gw": 49.07
    },
    {
     "date": "2026-12-05",
-    "unav_planned_gw": 13.21,
+    "unav_planned_gw": 13.3,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.21,
-    "avail_gw": 49.78
+    "unav_gw": 13.3,
+    "avail_gw": 49.69
    },
    {
     "date": "2026-12-06",
@@ -8443,7 +8443,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1710 messages, 194 séries nucléaires"
+   "msg": "1716 messages, 198 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8458,7 +8458,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "12 séances lues, 491 au total"
+   "msg": "11 séances lues, 491 au total"
   }
  ],
  "diag": {
@@ -8625,7 +8625,7 @@
        "36.06182",
        "158.33495"
       ],
-      "max": 7887.12012
+      "max": 7989.91455
      }
     ]
    },
