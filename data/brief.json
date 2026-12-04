@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:49:57Z",
+ "generated_at": "2026-12-04T21:05:31Z",
  "today": "2026-12-04",
  "series": {
   "2026-10-30": {
@@ -1694,7 +1694,7 @@
    "cons_min_gw": 55.06,
    "cons_max_gw": 72.95,
    "solar_gw": 1.86,
-   "nuc_avail_gw": 47.18,
+   "nuc_avail_gw": 47.24,
    "wind_gw": 1.42
   },
   {
@@ -1711,7 +1711,7 @@
    "cons_min_gw": 55.54,
    "cons_max_gw": 68.98,
    "solar_gw": 1.46,
-   "nuc_avail_gw": 48.77,
+   "nuc_avail_gw": 48.19,
    "wind_gw": 1.63
   },
   {
@@ -1724,7 +1724,7 @@
    },
    "cons_min_gw": 55.36,
    "cons_max_gw": 68.38,
-   "cons_gw": 60.18,
+   "cons_gw": 59.86,
    "nuc_avail_gw": 49.23
   },
   {
@@ -1764,7 +1764,7 @@
    "cons_min_gw": 57.67,
    "cons_max_gw": 74.85,
    "cons_gw": 67.96,
-   "nuc_avail_gw": 49.81
+   "nuc_avail_gw": 49.78
   },
   {
    "date": "2026-12-10",
@@ -1777,7 +1777,7 @@
    "cons_min_gw": 57.36,
    "cons_max_gw": 74.0,
    "cons_gw": 67.3,
-   "nuc_avail_gw": 50.67
+   "nuc_avail_gw": 50.26
   },
   {
    "date": "2026-12-11",
@@ -1790,7 +1790,7 @@
    "cons_min_gw": 56.55,
    "cons_max_gw": 72.91,
    "cons_gw": 66.31,
-   "nuc_avail_gw": 50.67
+   "nuc_avail_gw": 50.26
   },
   {
    "date": "2026-12-12",
@@ -1803,7 +1803,7 @@
    "cons_min_gw": 53.78,
    "cons_max_gw": 65.69,
    "cons_gw": 60.4,
-   "nuc_avail_gw": 49.83
+   "nuc_avail_gw": 49.42
   },
   {
    "date": "2026-12-13",
@@ -1812,7 +1812,7 @@
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
    "cons_gw": 61.05,
-   "nuc_avail_gw": 50.05
+   "nuc_avail_gw": 49.68
   },
   {
    "date": "2026-12-14",
@@ -4728,7 +4728,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-04T15:49:57Z",
+  "asof": "2026-12-04T21:05:31Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -5013,17 +5013,17 @@
    },
    {
     "date": "2026-12-04",
-    "unav_planned_gw": 15.55,
-    "unav_forced_gw": 0.26,
-    "unav_gw": 15.81,
-    "avail_gw": 47.18
+    "unav_planned_gw": 15.59,
+    "unav_forced_gw": 0.16,
+    "unav_gw": 15.75,
+    "avail_gw": 47.24
    },
    {
     "date": "2026-12-05",
-    "unav_planned_gw": 13.93,
-    "unav_forced_gw": 0.3,
-    "unav_gw": 14.22,
-    "avail_gw": 48.77
+    "unav_planned_gw": 14.8,
+    "unav_forced_gw": 0.0,
+    "unav_gw": 14.8,
+    "avail_gw": 48.19
    },
    {
     "date": "2026-12-06",
@@ -5048,38 +5048,38 @@
    },
    {
     "date": "2026-12-09",
-    "unav_planned_gw": 13.18,
+    "unav_planned_gw": 13.21,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.18,
-    "avail_gw": 49.81
+    "unav_gw": 13.21,
+    "avail_gw": 49.78
    },
    {
     "date": "2026-12-10",
-    "unav_planned_gw": 12.32,
+    "unav_planned_gw": 12.73,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.32,
-    "avail_gw": 50.67
+    "unav_gw": 12.73,
+    "avail_gw": 50.26
    },
    {
     "date": "2026-12-11",
-    "unav_planned_gw": 12.32,
+    "unav_planned_gw": 12.73,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.32,
-    "avail_gw": 50.67
+    "unav_gw": 12.73,
+    "avail_gw": 50.26
    },
    {
     "date": "2026-12-12",
-    "unav_planned_gw": 13.16,
+    "unav_planned_gw": 13.57,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.16,
-    "avail_gw": 49.83
+    "unav_gw": 13.57,
+    "avail_gw": 49.42
    },
    {
     "date": "2026-12-13",
-    "unav_planned_gw": 12.94,
+    "unav_planned_gw": 13.31,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.94,
-    "avail_gw": 50.05
+    "unav_gw": 13.31,
+    "avail_gw": 49.68
    },
    {
     "date": "2026-12-14",
@@ -7697,7 +7697,7 @@
     "unav_mw": 910,
     "nominal_mw": 910,
     "start": "2026-12-01T19:00",
-    "end": "2026-12-04T23:00",
+    "end": "2026-12-05T23:00",
     "ongoing": true,
     "reason": null
    },
@@ -7712,24 +7712,14 @@
     "reason": null
    },
    {
-    "unit": "CATTENOM 2",
-    "type": "forced",
-    "unav_mw": 300,
-    "nominal_mw": 1300,
-    "start": "2026-12-04T14:45",
-    "end": "2026-12-05T14:45",
-    "ongoing": true,
-    "reason": "La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h"
-   },
-   {
-    "unit": "CHINON 1",
-    "type": "forced",
-    "unav_mw": 155,
+    "unit": "CHINON 4",
+    "type": "planned",
+    "unav_mw": 405,
     "nominal_mw": 905,
-    "start": "2026-12-04T16:05",
-    "end": "2026-12-05T16:05",
-    "ongoing": true,
-    "reason": "La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h"
+    "start": "2026-12-09T22:30",
+    "end": "2026-12-13T21:30",
+    "ongoing": false,
+    "reason": null
    },
    {
     "unit": "ST LAURENT 1",
@@ -8219,43 +8209,43 @@
  },
  "sources": {},
  "omip": {
-  "session": "2026-12-03",
+  "session": "2026-12-04",
   "weeks": [
    {
     "label": "S50",
     "from": "2026-12-07",
     "to": "2026-12-13",
-    "base": 297.92,
-    "base_d1": 317.81,
+    "base": 258.76,
+    "base_d1": 297.92,
     "peak": null,
-    "asof": "2026-12-03"
+    "asof": "2026-12-04"
    },
    {
     "label": "S51",
     "from": "2026-12-14",
     "to": "2026-12-20",
-    "base": 220.55,
-    "base_d1": 230.02,
+    "base": 200.25,
+    "base_d1": 220.55,
     "peak": null,
-    "asof": "2026-12-03"
+    "asof": "2026-12-04"
    },
    {
     "label": "S52",
     "from": "2026-12-21",
     "to": "2026-12-27",
-    "base": 139.7,
-    "base_d1": 143.76,
+    "base": 140.55,
+    "base_d1": 139.7,
     "peak": null,
-    "asof": "2026-12-03"
+    "asof": "2026-12-04"
    },
    {
     "label": "S53",
     "from": "2026-12-28",
     "to": "2027-01-03",
-    "base": 137.0,
-    "base_d1": 144.55,
+    "base": 134.15,
+    "base_d1": 137.0,
     "peak": null,
-    "asof": "2026-12-03"
+    "asof": "2026-12-04"
    }
   ],
   "weekends": [
@@ -8263,92 +8253,101 @@
     "label": "WE 05Dec-26",
     "from": "2026-12-05",
     "to": "2026-12-06",
-    "base": 270.91,
-    "base_d1": 271.87,
+    "base": 260.43,
+    "base_d1": 270.91,
     "peak": null,
-    "asof": "2026-12-03"
+    "asof": "2026-12-04"
+   },
+   {
+    "label": "WE 12Dec-26",
+    "from": "2026-12-12",
+    "to": "2026-12-13",
+    "base": 195.81,
+    "base_d1": null,
+    "peak": null,
+    "asof": "2026-12-04"
    }
   ],
   "months": [
    {
     "contract": "M Jan-27",
-    "base": 214.62,
-    "base_d1": 229.31,
-    "asof": "2026-12-03"
+    "base": 206.12,
+    "base_d1": 214.62,
+    "asof": "2026-12-04"
    },
    {
     "contract": "M Feb-27",
-    "base": 195.98,
-    "base_d1": 210.15,
-    "asof": "2026-12-03"
+    "base": 188.48,
+    "base_d1": 195.98,
+    "asof": "2026-12-04"
    },
    {
     "contract": "M Mar-27",
-    "base": 135.3,
-    "base_d1": 142.32,
-    "asof": "2026-12-03"
+    "base": 131.36,
+    "base_d1": 135.3,
+    "asof": "2026-12-04"
    },
    {
     "contract": "M Apr-27",
-    "base": 99.89,
-    "base_d1": 98.97,
-    "asof": "2026-12-03"
+    "base": 100.82,
+    "base_d1": 99.89,
+    "asof": "2026-12-04"
    },
    {
     "contract": "M May-27",
-    "base": 63.08,
-    "base_d1": 62.54,
-    "asof": "2026-12-03"
+    "base": 63.51,
+    "base_d1": 63.08,
+    "asof": "2026-12-04"
    },
    {
     "contract": "M Jun-27",
-    "base": 87.94,
-    "base_d1": 87.17,
-    "asof": "2026-12-03"
+    "base": 88.66,
+    "base_d1": 87.94,
+    "asof": "2026-12-04"
    }
   ],
   "years": [
    {
     "contract": "YR-27",
-    "base": 121.24,
-    "base_d1": 123.07,
-    "asof": "2026-12-03"
+    "base": 120.88,
+    "base_d1": 121.24,
+    "asof": "2026-12-04"
    },
    {
     "contract": "YR-28",
-    "base": 69.14,
-    "base_d1": 69.97,
-    "asof": "2026-12-03"
+    "base": 69.44,
+    "base_d1": 69.14,
+    "asof": "2026-12-04"
    },
    {
     "contract": "YR-29",
-    "base": 61.19,
-    "base_d1": 62.18,
-    "asof": "2026-12-03"
+    "base": 62.41,
+    "base_d1": 61.19,
+    "asof": "2026-12-04"
    },
    {
     "contract": "YR-30",
-    "base": 62.77,
-    "base_d1": 62.36,
-    "asof": "2026-12-03"
+    "base": 63.5,
+    "base_d1": 62.77,
+    "asof": "2026-12-04"
    },
    {
     "contract": "YR-31",
-    "base": 65.23,
-    "base_d1": 64.82,
-    "asof": "2026-12-03"
+    "base": 65.96,
+    "base_d1": 65.23,
+    "asof": "2026-12-04"
    },
    {
     "contract": "YR-32",
-    "base": 66.69,
-    "base_d1": 66.28,
-    "asof": "2026-12-03"
+    "base": 67.42,
+    "base_d1": 66.69,
+    "asof": "2026-12-04"
    },
    {
     "contract": "YR-33",
-    "base": 66.94,
-    "base_d1": 66.53,
-    "asof": "2026-12-03"
+    "base": 67.67,
+    "base_d1": 66.94,
+    "asof": "2026-12-04"
    }
   ]
  },
@@ -8506,7 +8505,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1703 messages, 204 séries nucléaires"
+   "msg": "1710 messages, 205 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8521,7 +8520,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "11 séances lues, 492 au total"
+   "msg": "11 séances lues, 493 au total"
   }
  ],
  "diag": {
@@ -8615,9 +8614,9 @@
     "periods": [
      {
       "start": "2026-12-03T23:00Z",
-      "end": "2026-12-04T23:00Z",
+      "end": "2026-12-05T23:00Z",
       "res": "PT15M",
-      "n": 40,
+      "n": 79,
       "first": [
        "0",
        "40.08808",
@@ -8636,15 +8635,15 @@
     "periods": [
      {
       "start": "2026-12-03T23:00Z",
-      "end": "2026-12-04T23:00Z",
+      "end": "2026-12-05T23:00Z",
       "res": "PT15M",
-      "n": 96,
+      "n": 192,
       "first": [
        "208.43001",
        "210.14",
        "211.84"
       ],
-      "max": 240.31
+      "max": 421.13
      }
     ]
    },
@@ -8657,15 +8656,15 @@
     "periods": [
      {
       "start": "2026-12-03T23:00Z",
-      "end": "2026-12-04T23:00Z",
+      "end": "2026-12-05T23:00Z",
       "res": "PT15M",
-      "n": 96,
+      "n": 192,
       "first": [
        "1807.88989",
        "1785.09998",
        "1762.53003"
       ],
-      "max": 1807.88989
+      "max": 2653.67993
      }
     ]
    }
@@ -8709,7 +8708,7 @@
        "210.14",
        "211.84"
       ],
-      "max": 420.92001
+      "max": 421.13
      }
     ]
    },
@@ -8730,7 +8729,7 @@
        "1785.09998",
        "1762.53003"
       ],
-      "max": 2664.57983
+      "max": 2653.67993
      }
     ]
    }
