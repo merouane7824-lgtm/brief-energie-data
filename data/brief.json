@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:07:55Z",
+ "generated_at": "2026-12-05T14:39:53Z",
  "today": "2026-12-05",
  "series": {
   "2026-10-31": {
@@ -1648,6 +1648,35 @@
     237.61
    ],
    "spot_fr": 262.55
+  },
+  "2026-12-06": {
+   "spot_h": [
+    239.14,
+    231.59,
+    224.8,
+    215.38,
+    212.67,
+    211.4,
+    213.4,
+    220.01,
+    227.0,
+    225.7,
+    226.31,
+    224.34,
+    237.73,
+    224.53,
+    229.55,
+    260.24,
+    271.73,
+    291.9,
+    314.88,
+    307.38,
+    301.2,
+    279.38,
+    268.55,
+    254.53
+   ],
+   "spot_fr": 246.39
   }
  },
  "forecast": [
@@ -1671,14 +1700,14 @@
   {
    "date": "2026-12-06",
    "src": {
+    "cons_gw": "RTE D-1",
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE D-2",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
+   "cons_gw": 60.54,
    "cons_min_gw": 55.36,
    "cons_max_gw": 68.38,
-   "cons_gw": 59.81,
    "nuc_avail_gw": 49.23
   },
   {
@@ -1686,12 +1715,12 @@
    "src": {
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE WEEKLY",
+    "cons_gw": "RTE D-2",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
    "cons_min_gw": 56.61,
    "cons_max_gw": 76.85,
-   "cons_gw": 68.63,
+   "cons_gw": 67.88,
    "nuc_avail_gw": 49.25
   },
   {
@@ -1705,7 +1734,7 @@
    "cons_min_gw": 57.06,
    "cons_max_gw": 74.89,
    "cons_gw": 67.65,
-   "nuc_avail_gw": 49.6
+   "nuc_avail_gw": 49.71
   },
   {
    "date": "2026-12-09",
@@ -4701,7 +4730,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-05T00:07:55Z",
+  "asof": "2026-12-05T14:39:53Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -4986,8 +5015,8 @@
    },
    {
     "date": "2026-12-05",
-    "unav_planned_gw": 14.84,
-    "unav_forced_gw": 0.0,
+    "unav_planned_gw": 14.8,
+    "unav_forced_gw": 0.04,
     "unav_gw": 14.84,
     "avail_gw": 48.15
    },
@@ -5007,10 +5036,10 @@
    },
    {
     "date": "2026-12-08",
-    "unav_planned_gw": 13.39,
+    "unav_planned_gw": 13.28,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.39,
-    "avail_gw": 49.6
+    "unav_gw": 13.28,
+    "avail_gw": 49.71
    },
    {
     "date": "2026-12-09",
@@ -7645,16 +7674,6 @@
     "reason": null
    },
    {
-    "unit": "CRUAS 3",
-    "type": "planned",
-    "unav_mw": 915,
-    "nominal_mw": 915,
-    "start": "2026-11-27T12:30",
-    "end": "2026-12-05T03:00",
-    "ongoing": true,
-    "reason": null
-   },
-   {
     "unit": "DAMPIERRE 4",
     "type": "planned",
     "unav_mw": 890,
@@ -7670,7 +7689,7 @@
     "unav_mw": 910,
     "nominal_mw": 910,
     "start": "2026-12-01T19:00",
-    "end": "2026-12-05T23:00",
+    "end": "2026-12-05T20:00",
     "ongoing": true,
     "reason": null
    },
@@ -7680,7 +7699,7 @@
     "unav_mw": 527,
     "nominal_mw": 915,
     "start": "2026-12-03T10:41",
-    "end": "2026-12-08T07:30",
+    "end": "2026-12-08T02:30",
     "ongoing": true,
     "reason": null
    },
@@ -8408,12 +8427,12 @@
   {
    "step": "RTE consommation J/J+1",
    "ok": true,
-   "msg": "2 jours"
+   "msg": "3 jours"
   },
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "25 jours"
+   "msg": "20 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -8478,7 +8497,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1680 messages, 205 séries nucléaires"
+   "msg": "1681 messages, 206 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8592,10 +8611,10 @@
       "n": 40,
       "first": [
        "0",
-       "35.89515",
-       "149.44266"
+       "37.1907",
+       "164.6483"
       ],
-      "max": 7037.87402
+      "max": 7078.70703
      }
     ]
    },
@@ -8616,7 +8635,7 @@
        "202.81",
        "201.99001"
       ],
-      "max": 421.13
+      "max": 337.96997
      }
     ]
    },
@@ -8637,7 +8656,7 @@
        "1275.29004",
        "1256.13"
       ],
-      "max": 2653.67993
+      "max": 2552.72998
      }
     ]
    }
@@ -8657,10 +8676,10 @@
       "n": 40,
       "first": [
        "0",
-       "35.89515",
-       "149.44266"
+       "37.1907",
+       "164.6483"
       ],
-      "max": 7037.87402
+      "max": 7207.49658
      }
     ]
    },
@@ -8681,7 +8700,7 @@
        "202.81",
        "201.99001"
       ],
-      "max": 421.13
+      "max": 360.37
      }
     ]
    },
@@ -8702,7 +8721,7 @@
        "1275.29004",
        "1256.13"
       ],
-      "max": 2653.67993
+      "max": 2244.68994
      }
     ]
    }
