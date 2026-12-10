@@ -1,52 +1,7 @@
 {
- "generated_at": "2026-12-09T22:18:15Z",
- "today": "2026-12-09",
+ "generated_at": "2026-12-10T02:30:52Z",
+ "today": "2026-12-10",
  "series": {
-  "2026-11-04": {
-   "spot_h": [
-    211.03,
-    216.64,
-    213.74,
-    206.38,
-    209.37,
-    214.42,
-    238.97,
-    286.06,
-    300.0,
-    271.2,
-    232.69,
-    218.85,
-    216.6,
-    220.29,
-    228.76,
-    256.3,
-    295.21,
-    307.59,
-    307.95,
-    304.09,
-    280.33,
-    244.27,
-    236.89,
-    227.09
-   ],
-   "spot_fr": 247.7,
-   "bio_gw": 0.72,
-   "gas_gw": 5.88,
-   "coal_gw": 0.58,
-   "hydro_gw": 4.56,
-   "nuc_gw": 41.2,
-   "solar_gw": 2.1,
-   "wind_gw": 8.5,
-   "pump_gw": 0.68,
-   "exp_borders": {
-    "BE": -1.41,
-    "DE": 0.8,
-    "CH": 1.84,
-    "GB": -0.41
-   },
-   "exp_net_gw": 0.82,
-   "load_gw": 59.18
-  },
   "2026-11-05": {
    "spot_h": [
     202.03,
@@ -75,6 +30,7 @@
     253.04
    ],
    "spot_fr": 261.4,
+   "pump_gw": 0.69,
    "bio_gw": 0.71,
    "gas_gw": 5.95,
    "coal_gw": 0.67,
@@ -82,14 +38,14 @@
    "nuc_gw": 40.5,
    "solar_gw": 2.7,
    "wind_gw": 3.5,
-   "pump_gw": 0.69,
    "exp_borders": {
     "BE": -2.43,
     "DE": -0.34,
     "CH": 0.83,
+    "IT": 2.06,
     "GB": -0.88
    },
-   "exp_net_gw": -2.82,
+   "exp_net_gw": -0.76,
    "load_gw": 58.43
   },
   "2026-11-06": {
@@ -120,6 +76,7 @@
     252.58
    ],
    "spot_fr": 278.29,
+   "pump_gw": 0.31,
    "bio_gw": 0.72,
    "gas_gw": 6.84,
    "coal_gw": 0.99,
@@ -127,14 +84,14 @@
    "nuc_gw": 42.3,
    "solar_gw": 2.9,
    "wind_gw": 0.7,
-   "pump_gw": 0.31,
    "exp_borders": {
     "BE": -1.11,
     "DE": 0.07,
     "CH": 0.87,
+    "IT": 2.59,
     "GB": -0.12
    },
-   "exp_net_gw": -0.29,
+   "exp_net_gw": 2.3,
    "load_gw": 57.94
   },
   "2026-11-07": {
@@ -165,6 +122,7 @@
     238.65
    ],
    "spot_fr": 258.75,
+   "pump_gw": 0.53,
    "bio_gw": 0.72,
    "gas_gw": 6.61,
    "coal_gw": 0.04,
@@ -172,14 +130,14 @@
    "nuc_gw": 38.8,
    "solar_gw": 2.9,
    "wind_gw": 0.9,
-   "pump_gw": 0.53,
    "exp_borders": {
     "BE": -1.05,
     "DE": -0.04,
     "CH": 0.85,
+    "IT": 1.93,
     "GB": -0.2
    },
-   "exp_net_gw": -0.44,
+   "exp_net_gw": 1.49,
    "load_gw": 53.59
   },
   "2026-11-08": {
@@ -210,6 +168,7 @@
     223.07
    ],
    "spot_fr": 242.16,
+   "pump_gw": 1.08,
    "bio_gw": 0.73,
    "gas_gw": 5.87,
    "coal_gw": 0.04,
@@ -217,14 +176,14 @@
    "nuc_gw": 39.4,
    "solar_gw": 2.4,
    "wind_gw": 2.4,
-   "pump_gw": 1.08,
    "exp_borders": {
     "BE": -0.71,
     "DE": 0.34,
     "CH": 1.29,
+    "IT": 1.98,
     "GB": 0.09
    },
-   "exp_net_gw": 1.01,
+   "exp_net_gw": 2.99,
    "load_gw": 52.25
   },
   "2026-11-09": {
@@ -255,6 +214,7 @@
     254.21
    ],
    "spot_fr": 334.12,
+   "pump_gw": 0.67,
    "bio_gw": 0.75,
    "gas_gw": 6.73,
    "coal_gw": 0.49,
@@ -262,14 +222,14 @@
    "nuc_gw": 40.6,
    "solar_gw": 1.7,
    "wind_gw": 5.0,
-   "pump_gw": 0.67,
    "exp_borders": {
     "BE": 0.63,
     "DE": 1.96,
     "CH": 1.65,
+    "IT": 2.39,
     "GB": 0.46
    },
-   "exp_net_gw": 4.7,
+   "exp_net_gw": 7.09,
    "load_gw": 56.13
   },
   "2026-11-10": {
@@ -300,6 +260,7 @@
     220.64
    ],
    "spot_fr": 304.46,
+   "pump_gw": 0.73,
    "bio_gw": 0.75,
    "gas_gw": 6.98,
    "coal_gw": 0.47,
@@ -307,14 +268,14 @@
    "nuc_gw": 41.7,
    "solar_gw": 1.8,
    "wind_gw": 4.2,
-   "pump_gw": 0.73,
    "exp_borders": {
     "BE": 1.39,
     "DE": 2.79,
     "CH": 2.66,
+    "IT": 2.63,
     "GB": -0.21
    },
-   "exp_net_gw": 6.63,
+   "exp_net_gw": 9.26,
    "load_gw": 53.8
   },
   "2026-11-11": {
@@ -345,6 +306,7 @@
     210.12
    ],
    "spot_fr": 252.24,
+   "pump_gw": 0.8,
    "bio_gw": 0.72,
    "gas_gw": 6.28,
    "coal_gw": 0.46,
@@ -352,14 +314,14 @@
    "nuc_gw": 42.0,
    "solar_gw": 1.9,
    "wind_gw": 2.4,
-   "pump_gw": 0.8,
    "exp_borders": {
     "BE": 1.69,
     "DE": 2.89,
     "CH": 3.01,
+    "IT": 3.48,
     "GB": 1.66
    },
-   "exp_net_gw": 9.25,
+   "exp_net_gw": 12.73,
    "load_gw": 47.45
   },
   "2026-11-12": {
@@ -390,6 +352,7 @@
     164.76
    ],
    "spot_fr": 206.54,
+   "pump_gw": 0.67,
    "bio_gw": 0.72,
    "gas_gw": 5.09,
    "coal_gw": 0.04,
@@ -397,14 +360,14 @@
    "nuc_gw": 43.0,
    "solar_gw": 1.1,
    "wind_gw": 8.4,
-   "pump_gw": 0.67,
    "exp_borders": {
     "BE": 1.31,
     "DE": 2.01,
     "CH": 2.95,
+    "IT": 3.06,
     "GB": 1.36
    },
-   "exp_net_gw": 7.63,
+   "exp_net_gw": 10.69,
    "load_gw": 53.05
   },
   "2026-11-13": {
@@ -435,6 +398,7 @@
     203.81
    ],
    "spot_fr": 197.25,
+   "pump_gw": 1.05,
    "bio_gw": 0.73,
    "gas_gw": 3.62,
    "coal_gw": 0.04,
@@ -442,14 +406,14 @@
    "nuc_gw": 44.3,
    "solar_gw": 3.2,
    "wind_gw": 6.0,
-   "pump_gw": 1.05,
    "exp_borders": {
     "BE": 0.69,
     "DE": -0.85,
     "CH": 0.76,
+    "IT": 2.42,
     "GB": 3.06
    },
-   "exp_net_gw": 3.66,
+   "exp_net_gw": 6.08,
    "load_gw": 56.24
   },
   "2026-11-14": {
@@ -480,6 +444,7 @@
     193.97
    ],
    "spot_fr": 207.97,
+   "pump_gw": 0.61,
    "bio_gw": 0.72,
    "gas_gw": 2.94,
    "coal_gw": 0.04,
@@ -487,14 +452,14 @@
    "nuc_gw": 44.4,
    "solar_gw": 2.5,
    "wind_gw": 5.8,
-   "pump_gw": 0.61,
    "exp_borders": {
     "BE": 1.01,
     "DE": -1.0,
     "CH": 1.03,
+    "IT": 2.85,
     "GB": 2.67
    },
-   "exp_net_gw": 3.71,
+   "exp_net_gw": 6.56,
    "load_gw": 55.01
   },
   "2026-11-15": {
@@ -525,6 +490,7 @@
     128.64
    ],
    "spot_fr": 99.19,
+   "pump_gw": 2.05,
    "bio_gw": 0.75,
    "gas_gw": 1.89,
    "coal_gw": 0.04,
@@ -532,14 +498,14 @@
    "nuc_gw": 43.6,
    "solar_gw": 1.6,
    "wind_gw": 13.6,
-   "pump_gw": 2.05,
    "exp_borders": {
     "BE": 2.86,
     "DE": 1.36,
     "CH": 2.89,
+    "IT": 3.35,
     "GB": 3.0
    },
-   "exp_net_gw": 10.11,
+   "exp_net_gw": 13.46,
    "load_gw": 51.3
   },
   "2026-11-16": {
@@ -570,6 +536,7 @@
     190.18
    ],
    "spot_fr": 186.38,
+   "pump_gw": 0.88,
    "bio_gw": 0.74,
    "gas_gw": 3.83,
    "coal_gw": 0.04,
@@ -577,14 +544,14 @@
    "nuc_gw": 45.0,
    "solar_gw": 1.5,
    "wind_gw": 10.4,
-   "pump_gw": 0.88,
    "exp_borders": {
     "BE": 1.13,
     "DE": 1.37,
     "CH": 2.77,
+    "IT": 3.49,
     "GB": 2.98
    },
-   "exp_net_gw": 8.25,
+   "exp_net_gw": 11.74,
    "load_gw": 55.29
   },
   "2026-11-17": {
@@ -615,6 +582,7 @@
     29.96
    ],
    "spot_fr": 64.58,
+   "pump_gw": 1.66,
    "bio_gw": 0.75,
    "gas_gw": 1.21,
    "coal_gw": 0.04,
@@ -622,14 +590,14 @@
    "nuc_gw": 44.2,
    "solar_gw": 1.5,
    "wind_gw": 18.3,
-   "pump_gw": 1.66,
    "exp_borders": {
     "BE": 2.62,
     "DE": 2.49,
     "CH": 3.58,
+    "IT": 3.07,
     "GB": 3.07
    },
-   "exp_net_gw": 11.76,
+   "exp_net_gw": 14.83,
    "load_gw": 54.29
   },
   "2026-11-18": {
@@ -660,6 +628,7 @@
     73.95
    ],
    "spot_fr": 64.24,
+   "pump_gw": 1.45,
    "bio_gw": 0.75,
    "gas_gw": 1.14,
    "coal_gw": 0.04,
@@ -667,14 +636,14 @@
    "nuc_gw": 42.9,
    "solar_gw": 2.3,
    "wind_gw": 16.9,
-   "pump_gw": 1.45,
    "exp_borders": {
     "BE": 2.7,
     "DE": 1.83,
     "CH": 3.57,
+    "IT": 3.61,
     "GB": 2.97
    },
-   "exp_net_gw": 11.07,
+   "exp_net_gw": 14.68,
    "load_gw": 53.61
   },
   "2026-11-19": {
@@ -705,6 +674,7 @@
     76.55
    ],
    "spot_fr": 60.35,
+   "pump_gw": 1.29,
    "bio_gw": 0.76,
    "gas_gw": 1.2,
    "coal_gw": 0.04,
@@ -712,14 +682,14 @@
    "nuc_gw": 42.7,
    "solar_gw": 2.1,
    "wind_gw": 17.2,
-   "pump_gw": 1.29,
    "exp_borders": {
     "BE": 2.97,
     "DE": 2.63,
     "CH": 3.1,
+    "IT": 3.3,
     "GB": 3.07
    },
-   "exp_net_gw": 11.77,
+   "exp_net_gw": 15.07,
    "load_gw": 54.58
   },
   "2026-11-20": {
@@ -750,6 +720,7 @@
     190.7
    ],
    "spot_fr": 123.54,
+   "pump_gw": 0.95,
    "bio_gw": 0.77,
    "gas_gw": 2.06,
    "coal_gw": 0.04,
@@ -757,17 +728,18 @@
    "nuc_gw": 45.0,
    "solar_gw": 2.1,
    "wind_gw": 14.5,
-   "pump_gw": 0.95,
    "exp_borders": {
     "BE": 2.96,
     "DE": 2.3,
     "CH": 2.0,
+    "IT": 2.83,
     "GB": 3.07
    },
-   "exp_net_gw": 10.33,
+   "exp_net_gw": 13.16,
    "load_gw": 55.26
   },
   "2026-11-21": {
+   "pump_gw": 0.52,
    "bio_gw": 0.74,
    "gas_gw": 2.41,
    "coal_gw": 0.04,
@@ -775,14 +747,14 @@
    "nuc_gw": 44.4,
    "solar_gw": 2.2,
    "wind_gw": 3.5,
-   "pump_gw": 0.52,
    "exp_borders": {
     "BE": 1.74,
     "DE": 0.49,
     "CH": 2.06,
+    "IT": 3.35,
     "GB": 3.04
    },
-   "exp_net_gw": 7.33,
+   "exp_net_gw": 10.68,
    "load_gw": 51.06
   },
   "2026-11-22": {
@@ -813,6 +785,7 @@
     190.45
    ],
    "spot_fr": 90.72,
+   "pump_gw": 1.54,
    "bio_gw": 0.75,
    "gas_gw": 1.4,
    "coal_gw": 0.04,
@@ -820,14 +793,14 @@
    "nuc_gw": 42.9,
    "solar_gw": 1.6,
    "wind_gw": 9.9,
-   "pump_gw": 1.54,
    "exp_borders": {
     "BE": 2.18,
     "DE": 1.62,
     "CH": 2.35,
+    "IT": 3.3,
     "GB": 3.06
    },
-   "exp_net_gw": 9.21,
+   "exp_net_gw": 12.51,
    "load_gw": 51.11
   },
   "2026-11-23": {
@@ -858,6 +831,7 @@
     213.6
    ],
    "spot_fr": 239.56,
+   "pump_gw": 0.62,
    "bio_gw": 0.74,
    "gas_gw": 4.89,
    "coal_gw": 0.21,
@@ -865,14 +839,14 @@
    "nuc_gw": 43.9,
    "solar_gw": 2.3,
    "wind_gw": 5.7,
-   "pump_gw": 0.62,
    "exp_borders": {
     "BE": 0.87,
     "DE": 1.17,
     "CH": 1.04,
+    "IT": 2.44,
     "GB": 1.54
    },
-   "exp_net_gw": 4.62,
+   "exp_net_gw": 7.06,
    "load_gw": 58.44
   },
   "2026-11-24": {
@@ -903,6 +877,7 @@
     211.69
    ],
    "spot_fr": 245.27,
+   "pump_gw": 0.53,
    "bio_gw": 0.74,
    "gas_gw": 5.73,
    "coal_gw": 0.04,
@@ -910,14 +885,14 @@
    "nuc_gw": 44.4,
    "solar_gw": 1.6,
    "wind_gw": 7.1,
-   "pump_gw": 0.53,
    "exp_borders": {
     "BE": 0.27,
     "DE": 2.23,
     "CH": 1.62,
+    "IT": 3.2,
     "GB": -0.89
    },
-   "exp_net_gw": 3.23,
+   "exp_net_gw": 6.43,
    "load_gw": 62.07
   },
   "2026-11-25": {
@@ -948,6 +923,7 @@
     215.39
    ],
    "spot_fr": 255.16,
+   "pump_gw": 0.86,
    "bio_gw": 0.7,
    "gas_gw": 5.45,
    "coal_gw": 0.04,
@@ -955,14 +931,14 @@
    "nuc_gw": 44.6,
    "solar_gw": 1.4,
    "wind_gw": 5.2,
-   "pump_gw": 0.86,
    "exp_borders": {
     "BE": -1.12,
     "DE": 0.62,
     "CH": 1.65,
+    "IT": 2.62,
     "GB": -0.32
    },
-   "exp_net_gw": 0.83,
+   "exp_net_gw": 3.45,
    "load_gw": 62.64
   },
   "2026-11-26": {
@@ -993,6 +969,7 @@
     240.45
    ],
    "spot_fr": 289.44,
+   "pump_gw": 0.81,
    "bio_gw": 0.72,
    "gas_gw": 5.66,
    "coal_gw": 0.51,
@@ -1000,14 +977,14 @@
    "nuc_gw": 45.2,
    "solar_gw": 1.5,
    "wind_gw": 3.1,
-   "pump_gw": 0.81,
    "exp_borders": {
     "BE": -0.63,
     "DE": 1.66,
     "CH": 0.82,
+    "IT": 1.66,
     "GB": -0.55
    },
-   "exp_net_gw": 1.3,
+   "exp_net_gw": 2.96,
    "load_gw": 63.68
   },
   "2026-11-27": {
@@ -1038,6 +1015,7 @@
     214.01
    ],
    "spot_fr": 299.05,
+   "pump_gw": 0.38,
    "bio_gw": 0.73,
    "gas_gw": 6.79,
    "coal_gw": 0.56,
@@ -1045,14 +1023,14 @@
    "nuc_gw": 45.2,
    "solar_gw": 2.2,
    "wind_gw": 3.7,
-   "pump_gw": 0.38,
    "exp_borders": {
     "BE": 0.05,
     "DE": 1.94,
     "CH": 1.03,
+    "IT": 2.31,
     "GB": -0.77
    },
-   "exp_net_gw": 2.25,
+   "exp_net_gw": 4.56,
    "load_gw": 65.48
   },
   "2026-11-28": {
@@ -1083,6 +1061,7 @@
     197.4
    ],
    "spot_fr": 201.26,
+   "pump_gw": 1.54,
    "bio_gw": 0.71,
    "gas_gw": 4.57,
    "coal_gw": 0.04,
@@ -1090,14 +1069,14 @@
    "nuc_gw": 45.1,
    "solar_gw": 2.9,
    "wind_gw": 8.7,
-   "pump_gw": 1.54,
    "exp_borders": {
     "BE": -1.07,
     "DE": -0.86,
     "CH": 1.69,
+    "IT": 2.8,
     "GB": 0.62
    },
-   "exp_net_gw": 0.38,
+   "exp_net_gw": 3.18,
    "load_gw": 61.54
   },
   "2026-11-29": {
@@ -1128,6 +1107,7 @@
     198.94
    ],
    "spot_fr": 203.79,
+   "pump_gw": 1.49,
    "bio_gw": 0.72,
    "gas_gw": 4.28,
    "coal_gw": 0.04,
@@ -1135,14 +1115,14 @@
    "nuc_gw": 46.6,
    "solar_gw": 1.6,
    "wind_gw": 4.4,
-   "pump_gw": 1.49,
    "exp_borders": {
     "BE": -0.53,
     "DE": -1.54,
     "CH": 0.96,
+    "IT": 2.15,
     "GB": 0.53
    },
-   "exp_net_gw": -0.58,
+   "exp_net_gw": 1.57,
    "load_gw": 59.1
   },
   "2026-11-30": {
@@ -1173,6 +1153,7 @@
     198.99
    ],
    "spot_fr": 241.39,
+   "pump_gw": 0.73,
    "bio_gw": 0.7,
    "gas_gw": 6.39,
    "coal_gw": 0.04,
@@ -1180,14 +1161,14 @@
    "nuc_gw": 46.5,
    "solar_gw": 1.7,
    "wind_gw": 4.8,
-   "pump_gw": 0.73,
    "exp_borders": {
     "BE": -0.68,
     "DE": 1.0,
     "CH": 0.74,
+    "IT": 2.73,
     "GB": -1.67
    },
-   "exp_net_gw": -0.61,
+   "exp_net_gw": 2.12,
    "load_gw": 64.01
   },
   "2026-12-01": {
@@ -1218,6 +1199,7 @@
     212.56
    ],
    "spot_fr": 229.63,
+   "pump_gw": 0.82,
    "bio_gw": 0.7,
    "gas_gw": 5.76,
    "coal_gw": 0.04,
@@ -1225,14 +1207,14 @@
    "nuc_gw": 46.9,
    "solar_gw": 1.3,
    "wind_gw": 6.7,
-   "pump_gw": 0.82,
    "exp_borders": {
     "BE": -1.38,
     "DE": 0.76,
     "CH": 0.9,
+    "IT": 2.51,
     "GB": -1.95
    },
-   "exp_net_gw": -1.67,
+   "exp_net_gw": 0.84,
    "load_gw": 65.06
   },
   "2026-12-02": {
@@ -1263,6 +1245,7 @@
     236.29
    ],
    "spot_fr": 251.24,
+   "pump_gw": 0.78,
    "bio_gw": 0.72,
    "gas_gw": 5.88,
    "coal_gw": 0.04,
@@ -1270,14 +1253,14 @@
    "nuc_gw": 46.3,
    "solar_gw": 2.0,
    "wind_gw": 4.9,
-   "pump_gw": 0.78,
    "exp_borders": {
     "BE": -1.25,
     "DE": 0.44,
     "CH": 0.86,
+    "IT": 1.78,
     "GB": -0.2
    },
-   "exp_net_gw": -0.15,
+   "exp_net_gw": 1.63,
    "load_gw": 63.92
   },
   "2026-12-03": {
@@ -1308,6 +1291,7 @@
     290.0
    ],
    "spot_fr": 368.28,
+   "pump_gw": 0.73,
    "bio_gw": 0.77,
    "gas_gw": 7.19,
    "coal_gw": 0.25,
@@ -1315,14 +1299,14 @@
    "nuc_gw": 46.5,
    "solar_gw": 1.8,
    "wind_gw": 2.0,
-   "pump_gw": 0.73,
    "exp_borders": {
     "BE": 0.7,
     "DE": 2.54,
     "CH": 0.57,
+    "IT": 0.66,
     "GB": 0.62
    },
-   "exp_net_gw": 4.43,
+   "exp_net_gw": 5.09,
    "load_gw": 62.73
   },
   "2026-12-04": {
@@ -1353,6 +1337,7 @@
     270.06
    ],
    "spot_fr": 396.55,
+   "pump_gw": 0.54,
    "bio_gw": 0.77,
    "gas_gw": 7.37,
    "coal_gw": 0.57,
@@ -1360,14 +1345,14 @@
    "nuc_gw": 46.6,
    "solar_gw": 2.0,
    "wind_gw": 1.3,
-   "pump_gw": 0.54,
    "exp_borders": {
     "BE": 1.21,
     "DE": 3.24,
     "CH": 1.56,
+    "IT": 0.99,
     "GB": -1.01
    },
-   "exp_net_gw": 5.0,
+   "exp_net_gw": 5.99,
    "load_gw": 62.67
   },
   "2026-12-05": {
@@ -1398,6 +1383,7 @@
     237.61
    ],
    "spot_fr": 262.55,
+   "pump_gw": 0.91,
    "bio_gw": 0.75,
    "gas_gw": 6.96,
    "coal_gw": 0.04,
@@ -1405,14 +1391,14 @@
    "nuc_gw": 47.6,
    "solar_gw": 1.3,
    "wind_gw": 1.5,
-   "pump_gw": 0.91,
    "exp_borders": {
     "BE": 0.92,
     "DE": 3.29,
     "CH": 1.62,
+    "IT": 0.49,
     "GB": -0.69
    },
-   "exp_net_gw": 5.14,
+   "exp_net_gw": 5.63,
    "load_gw": 60.1
   },
   "2026-12-06": {
@@ -1443,6 +1429,7 @@
     254.53
    ],
    "spot_fr": 246.39,
+   "pump_gw": 1.37,
    "bio_gw": 0.74,
    "gas_gw": 6.9,
    "coal_gw": 0.17,
@@ -1450,14 +1437,14 @@
    "nuc_gw": 49.2,
    "solar_gw": 1.4,
    "wind_gw": 2.4,
-   "pump_gw": 1.37,
    "exp_borders": {
     "BE": 0.69,
     "DE": 3.4,
     "CH": 2.14,
+    "IT": 0.84,
     "GB": -1.1
    },
-   "exp_net_gw": 5.13,
+   "exp_net_gw": 5.97,
    "load_gw": 61.26
   },
   "2026-12-07": {
@@ -1488,6 +1475,7 @@
     224.08
    ],
    "spot_fr": 317.44,
+   "pump_gw": 0.34,
    "bio_gw": 0.76,
    "gas_gw": 6.77,
    "coal_gw": 1.21,
@@ -1495,14 +1483,14 @@
    "nuc_gw": 49.4,
    "solar_gw": 1.4,
    "wind_gw": 1.1,
-   "pump_gw": 0.34,
    "exp_borders": {
     "BE": -0.03,
     "DE": 2.33,
     "CH": -0.4,
+    "IT": -0.41,
     "GB": -1.49
    },
-   "exp_net_gw": 0.41,
+   "exp_net_gw": 0.0,
    "load_gw": 71.6
   },
   "2026-12-08": {
@@ -1533,6 +1521,7 @@
     220.8
    ],
    "spot_fr": 280.25,
+   "pump_gw": 0.63,
    "bio_gw": 0.74,
    "gas_gw": 7.01,
    "coal_gw": 0.93,
@@ -1540,14 +1529,14 @@
    "nuc_gw": 49.7,
    "solar_gw": 1.2,
    "wind_gw": 1.8,
-   "pump_gw": 0.63,
    "exp_borders": {
     "BE": -1.0,
     "DE": 0.41,
     "CH": -0.08,
+    "IT": -0.49,
     "GB": -1.99
    },
-   "exp_net_gw": -2.66,
+   "exp_net_gw": -3.15,
    "load_gw": 73.66
   },
   "2026-12-09": {
@@ -1577,7 +1566,24 @@
     189.4,
     181.85
    ],
-   "spot_fr": 214.24
+   "spot_fr": 214.24,
+   "pump_gw": 0.42,
+   "bio_gw": 0.71,
+   "gas_gw": 5.97,
+   "coal_gw": 0.05,
+   "hydro_gw": 5.59,
+   "nuc_gw": 50.2,
+   "solar_gw": 1.1,
+   "wind_gw": 7.8,
+   "exp_borders": {
+    "BE": -1.02,
+    "DE": 1.22,
+    "CH": 1.62,
+    "IT": 1.45,
+    "GB": -1.69
+   },
+   "exp_net_gw": 1.58,
+   "load_gw": 69.88
   },
   "2026-12-10": {
    "spot_h": [
@@ -1611,37 +1617,20 @@
  },
  "forecast": [
   {
-   "date": "2026-12-09",
-   "src": {
-    "cons_min_gw": "ENTSO-E week-ahead",
-    "cons_max_gw": "ENTSO-E week-ahead",
-    "solar_gw": "ENTSO-E day-ahead",
-    "cons_gw": "RTE D-1",
-    "nuc_avail_gw": "ENTSO-E indisponibilités",
-    "wind_gw": "ENTSO-E day-ahead"
-   },
-   "cons_min_gw": 57.67,
-   "cons_max_gw": 74.85,
-   "solar_gw": 1.05,
-   "cons_gw": 70.35,
-   "nuc_avail_gw": 50.6,
-   "wind_gw": 8.57
-  },
-  {
    "date": "2026-12-10",
    "src": {
+    "cons_gw": "RTE D-1",
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
     "solar_gw": "ENTSO-E day-ahead",
-    "cons_gw": "RTE D-1",
     "nuc_avail_gw": "ENTSO-E indisponibilités",
     "wind_gw": "ENTSO-E day-ahead"
    },
+   "cons_gw": 66.03,
    "cons_min_gw": 57.36,
    "cons_max_gw": 74.0,
    "solar_gw": 1.08,
-   "cons_gw": 66.03,
-   "nuc_avail_gw": 50.21,
+   "nuc_avail_gw": 50.14,
    "wind_gw": 13.79
   },
   {
@@ -1655,20 +1644,20 @@
    "cons_min_gw": 56.55,
    "cons_max_gw": 72.91,
    "cons_gw": 64.05,
-   "nuc_avail_gw": 50.2
+   "nuc_avail_gw": 50.13
   },
   {
    "date": "2026-12-12",
    "src": {
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE WEEKLY",
+    "cons_gw": "RTE D-2",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
    "cons_min_gw": 53.78,
    "cons_max_gw": 65.69,
-   "cons_gw": 60.84,
-   "nuc_avail_gw": 49.42
+   "cons_gw": 60.53,
+   "nuc_avail_gw": 49.35
   },
   {
    "date": "2026-12-13",
@@ -1681,7 +1670,7 @@
    "cons_min_gw": 54.75,
    "cons_max_gw": 67.44,
    "cons_gw": 59.06,
-   "nuc_avail_gw": 49.68
+   "nuc_avail_gw": 49.58
   },
   {
    "date": "2026-12-14",
@@ -1738,17 +1727,23 @@
   {
    "date": "2026-12-18",
    "src": {
+    "cons_min_gw": "ENTSO-E week-ahead",
+    "cons_max_gw": "ENTSO-E week-ahead",
     "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
+   "cons_min_gw": 52.57,
+   "cons_max_gw": 69.2,
    "cons_gw": 62.81,
    "nuc_avail_gw": 51.31
   },
   {
    "date": "2026-12-19",
    "src": {
+    "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
+   "cons_gw": 59.09,
    "nuc_avail_gw": 51.05
   },
   {
@@ -4221,16 +4216,17 @@
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
    "nuc_avail_gw": 56.62
+  },
+  {
+   "date": "2027-12-08",
+   "src": {
+    "nuc_avail_gw": "ENTSO-E indisponibilités"
+   },
+   "nuc_avail_gw": 57.53
   }
  ],
  "load_outlook": {
   "week_ahead": [
-   {
-    "from": "2026-12-09",
-    "to": "2026-12-09",
-    "min_gw": 57.67,
-    "max_gw": 74.85
-   },
    {
     "from": "2026-12-10",
     "to": "2026-12-10",
@@ -4278,6 +4274,12 @@
     "to": "2026-12-17",
     "min_gw": 53.96,
     "max_gw": 72.5
+   },
+   {
+    "from": "2026-12-18",
+    "to": "2026-12-18",
+    "min_gw": 52.57,
+    "max_gw": 69.2
    }
   ],
   "month_ahead": [
@@ -4658,17 +4660,9 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-09T22:18:15Z",
+  "asof": "2026-12-10T02:30:52Z",
   "installed_gw": 62.99,
   "daily": [
-   {
-    "date": "2026-11-04",
-    "unav_planned_gw": 18.66,
-    "unav_forced_gw": 2.3,
-    "unav_gw": 20.96,
-    "avail_gw": 42.03,
-    "actual_gw": 41.2
-   },
    {
     "date": "2026-11-05",
     "unav_planned_gw": 17.22,
@@ -4946,35 +4940,36 @@
     "unav_planned_gw": 12.38,
     "unav_forced_gw": 0.01,
     "unav_gw": 12.39,
-    "avail_gw": 50.6
+    "avail_gw": 50.6,
+    "actual_gw": 50.2
    },
    {
     "date": "2026-12-10",
-    "unav_planned_gw": 12.78,
+    "unav_planned_gw": 12.85,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.78,
-    "avail_gw": 50.21
+    "unav_gw": 12.85,
+    "avail_gw": 50.14
    },
    {
     "date": "2026-12-11",
-    "unav_planned_gw": 12.79,
+    "unav_planned_gw": 12.86,
     "unav_forced_gw": 0.0,
-    "unav_gw": 12.79,
-    "avail_gw": 50.2
+    "unav_gw": 12.86,
+    "avail_gw": 50.13
    },
    {
     "date": "2026-12-12",
-    "unav_planned_gw": 13.57,
+    "unav_planned_gw": 13.64,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.57,
-    "avail_gw": 49.42
+    "unav_gw": 13.64,
+    "avail_gw": 49.35
    },
    {
     "date": "2026-12-13",
-    "unav_planned_gw": 13.31,
+    "unav_planned_gw": 13.41,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.31,
-    "avail_gw": 49.68
+    "unav_gw": 13.41,
+    "avail_gw": 49.58
    },
    {
     "date": "2026-12-14",
@@ -7488,6 +7483,13 @@
     "unav_forced_gw": 0.0,
     "unav_gw": 6.38,
     "avail_gw": 56.62
+   },
+   {
+    "date": "2027-12-08",
+    "unav_planned_gw": 5.46,
+    "unav_forced_gw": 0.0,
+    "unav_gw": 5.46,
+    "avail_gw": 57.53
    }
   ],
   "outages": [
@@ -7604,11 +7606,11 @@
    {
     "unit": "CHINON 4",
     "type": "planned",
-    "unav_mw": 405,
+    "unav_mw": 475,
     "nominal_mw": 905,
     "start": "2026-12-10T00:00",
-    "end": "2026-12-13T21:30",
-    "ongoing": false,
+    "end": "2026-12-14T00:00",
+    "ongoing": true,
     "reason": null
    },
    {
@@ -8104,7 +8106,7 @@
   ],
   "n_units": 57,
   "horizon_end": "2028-07-21",
-  "window_end": "2027-12-08",
+  "window_end": "2027-12-09",
   "source": "ENTSO-E Transparency Platform, indisponibilités des unités de production (données RTE/EDF)"
  },
  "sources": {},
@@ -8256,32 +8258,32 @@
   {
    "step": "  flux BE",
    "ok": true,
-   "msg": "36 jours"
+   "msg": "35 jours"
   },
   {
    "step": "  flux DE",
    "ok": true,
-   "msg": "36 jours"
+   "msg": "35 jours"
   },
   {
    "step": "  flux CH",
    "ok": true,
-   "msg": "36 jours"
+   "msg": "35 jours"
   },
   {
    "step": "  flux IT",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"638aeaee0e269bf094a274eed5f2dbc4\",\"timestamp\":\"2026-12-09T22:20:08.175Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "  flux ES",
    "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"9dcd710950eef318300ab462bdcc59d5\",\"timestamp\":\"2026-12-09T22:20:14.560Z\",\"type\":\"error\",\"m'"
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"c00225a03c5682356d866c132e5d8bda\",\"timestamp\":\"2026-12-10T02:35:35.830Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "  flux GB",
    "ok": true,
-   "msg": "36 jours"
+   "msg": "35 jours"
   },
   {
    "step": "ENTSO-E échanges physiques aux frontières (A11)",
@@ -8295,8 +8297,8 @@
   },
   {
    "step": "ENTSO-E prévision conso J/J+1 (A65 A01)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"fd079d2f1b8a192e113285c402c6caf0\",\"timestamp\":\"2026-12-09T22:21:22.479Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": ""
   },
   {
    "step": "ENTSO-E prévision conso semaine (A65 A31)",
@@ -8331,7 +8333,7 @@
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "23 jours"
+   "msg": "19 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -8396,7 +8398,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1663 messages, 207 séries nucléaires"
+   "msg": "1647 messages, 204 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8411,7 +8413,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "10 séances lues, 496 au total"
+   "msg": "11 séances lues, 496 au total"
   }
  ],
  "diag": {
@@ -8439,14 +8441,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 79,
+      "n": 40,
       "first": [
        "0",
-       "20.09517",
-       "101.15396"
+       "19.9284",
+       "114.77544"
       ],
       "max": 5187.54639
      }
@@ -8460,14 +8462,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "447.83002",
-       "460.70999",
-       "473.58997"
+       "912.85999",
+       "929.82001",
+       "946.77008"
       ],
       "max": 1805.66003
      }
@@ -8481,14 +8483,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "3544.79004",
-       "3646.91992",
-       "3749.04004"
+       "7688.67041",
+       "7720.18018",
+       "7751.69971"
       ],
       "max": 16739.36914
      }
@@ -8504,14 +8506,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 79,
+      "n": 40,
       "first": [
        "0",
-       "20.09517",
-       "101.15396"
+       "19.9284",
+       "114.77544"
       ],
       "max": 5187.54639
      }
@@ -8525,14 +8527,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "440.53998",
-       "453.73999",
-       "466.95001"
+       "904.28003",
+       "921.00006",
+       "937.71997"
       ],
       "max": 1795.65002
      }
@@ -8546,14 +8548,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "3454.5",
-       "3559.61011",
-       "3664.73022"
+       "7628.67969",
+       "7662.7998",
+       "7696.93066"
       ],
       "max": 16736.33984
      }
@@ -8569,14 +8571,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 79,
+      "n": 40,
       "first": [
        "0",
-       "20.09517",
-       "101.15396"
+       "19.9284",
+       "114.77544"
       ],
       "max": 5187.54639
      }
@@ -8590,14 +8592,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "440.53998",
-       "453.73999",
-       "466.95001"
+       "904.28003",
+       "921.00006",
+       "937.71997"
       ],
       "max": 1795.65002
      }
@@ -8611,14 +8613,14 @@
     "out": null,
     "periods": [
      {
-      "start": "2026-12-08T23:00Z",
+      "start": "2026-12-09T23:00Z",
       "end": "2026-12-10T23:00Z",
       "res": "PT15M",
-      "n": 192,
+      "n": 96,
       "first": [
-       "3454.5",
-       "3559.61011",
-       "3664.73022"
+       "7628.67969",
+       "7662.7998",
+       "7696.93066"
       ],
       "max": 16736.33984
      }
