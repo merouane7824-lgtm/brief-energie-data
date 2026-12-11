@@ -1,6 +1,6 @@
-OK   ENTSO-E prix day-ahead (A44)
+FAIL ENTSO-E prix day-ahead (A44) : HTTP 527, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/interruptedConnection":{"id":"fbfeb9d982a1ba2f5f4b15d5be6ef89d","timestamp":"2026-12-11T06:03:19.230Z","type":"er'
 OK   ENTSO-E production réalisée par filière (A75)
-OK     flux BE : 35 jours
+FAIL   flux BE : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"bb83981b731202521cdef47b15b8ec43","timestamp":"2026-12-11T06:03:41.107Z","type":"error","m'
 OK     flux DE : 35 jours
 OK     flux CH : 35 jours
 OK     flux IT : 35 jours
@@ -32,4 +32,4 @@ OK     nucléaire A80 : 1631 messages, 193 séries nucléaires
 OK   OMIP séance la plus récente (semaines, week-ends, mois, années)
 OK   OMIP historique des Cal
 OK     OMIP historique : 11 séances lues, 497 au total
-24 étapes OK, 10 en échec
+22 étapes OK, 12 en échec
