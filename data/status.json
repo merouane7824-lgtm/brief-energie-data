@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T00:24:02Z",
+ "generated_at": "2026-12-12T06:00:35Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"f54cdef395d2b4de6a33241519b22dc6\",\"timestamp\":\"2026-12-12T06:00:40.429Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E production réalisée par filière (A75)",
@@ -13,8 +13,8 @@
   },
   {
    "step": "  flux BE",
-   "ok": true,
-   "msg": "35 jours"
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"713f3671433ebc36221ab12df2c3fd15\",\"timestamp\":\"2026-12-12T06:01:10.862Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "  flux DE",
@@ -68,8 +68,8 @@
   },
   {
    "step": "ENTSO-E prévision conso année (A65 A33)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"05805b0eb24e10e99a796ba6631437c8\",\"timestamp\":\"2026-12-12T06:05:36.132Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E prévision éolien/solaire (A69)",
@@ -84,12 +84,12 @@
   {
    "step": "RTE consommation J/J+1",
    "ok": true,
-   "msg": "2 jours"
+   "msg": "3 jours"
   },
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "28 jours"
+   "msg": "22 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -154,7 +154,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1623 messages, 196 séries nucléaires"
+   "msg": "1625 messages, 198 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
