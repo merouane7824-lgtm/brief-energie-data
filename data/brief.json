@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:09:49Z",
+ "generated_at": "2026-12-14T08:20:46Z",
  "today": "2026-12-14",
  "series": {
   "2026-11-09": {
@@ -1665,7 +1665,7 @@
    "cons_min_gw": 52.59,
    "cons_max_gw": 73.53,
    "solar_gw": 1.23,
-   "nuc_avail_gw": 49.92,
+   "nuc_avail_gw": 49.94,
    "wind_gw": 5.76
   },
   {
@@ -1691,7 +1691,7 @@
    },
    "cons_min_gw": 55.05,
    "cons_max_gw": 74.18,
-   "cons_gw": 62.54,
+   "cons_gw": 62.49,
    "nuc_avail_gw": 51.21
   },
   {
@@ -4675,7 +4675,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-14T07:09:49Z",
+  "asof": "2026-12-14T08:20:46Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -4960,10 +4960,10 @@
    },
    {
     "date": "2026-12-14",
-    "unav_planned_gw": 12.19,
+    "unav_planned_gw": 12.17,
     "unav_forced_gw": 0.88,
-    "unav_gw": 13.07,
-    "avail_gw": 49.92
+    "unav_gw": 13.05,
+    "avail_gw": 49.94
    },
    {
     "date": "2026-12-15",
@@ -7609,26 +7609,6 @@
     "reason": null
    },
    {
-    "unit": "CHINON 4",
-    "type": "planned",
-    "unav_mw": 490,
-    "nominal_mw": 905,
-    "start": "2026-12-10T00:00",
-    "end": "2026-12-14T10:00",
-    "ongoing": true,
-    "reason": null
-   },
-   {
-    "unit": "CRUAS 4",
-    "type": "forced",
-    "unav_mw": 915,
-    "nominal_mw": 915,
-    "start": "2026-12-10T14:10",
-    "end": "2026-12-14T09:00",
-    "ongoing": true,
-    "reason": null
-   },
-   {
     "unit": "GRAVELINES 1",
     "type": "planned",
     "unav_mw": 550,
@@ -8432,7 +8412,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1618 messages, 196 séries nucléaires"
+   "msg": "1621 messages, 196 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8614,7 +8594,7 @@
        "16.96568",
        "100.4284"
       ],
-      "max": 6769.85986
+      "max": 6993.05469
      }
     ]
    },
@@ -8635,7 +8615,7 @@
        "380.28",
        "370.91998"
       ],
-      "max": 813.93005
+      "max": 816.31
      }
     ]
    },
@@ -8656,7 +8636,7 @@
        "3730.88989",
        "3713.51001"
       ],
-      "max": 6629.83984
+      "max": 6744.02979
      }
     ]
    }
