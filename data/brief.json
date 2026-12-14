@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:55:48Z",
+ "generated_at": "2026-12-14T07:09:49Z",
  "today": "2026-12-14",
  "series": {
   "2026-11-09": {
@@ -1665,20 +1665,20 @@
    "cons_min_gw": 52.59,
    "cons_max_gw": 73.53,
    "solar_gw": 1.23,
-   "nuc_avail_gw": 50.0,
+   "nuc_avail_gw": 49.92,
    "wind_gw": 5.76
   },
   {
    "date": "2026-12-15",
    "src": {
+    "cons_gw": "RTE D-1",
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE D-1",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
+   "cons_gw": 61.65,
    "cons_min_gw": 54.15,
    "cons_max_gw": 72.46,
-   "cons_gw": 61.74,
    "nuc_avail_gw": 51.03
   },
   {
@@ -1691,8 +1691,8 @@
    },
    "cons_min_gw": 55.05,
    "cons_max_gw": 74.18,
-   "cons_gw": 62.35,
-   "nuc_avail_gw": 51.28
+   "cons_gw": 62.54,
+   "nuc_avail_gw": 51.21
   },
   {
    "date": "2026-12-17",
@@ -4675,7 +4675,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-14T03:55:48Z",
+  "asof": "2026-12-14T07:09:49Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -4960,10 +4960,10 @@
    },
    {
     "date": "2026-12-14",
-    "unav_planned_gw": 12.11,
+    "unav_planned_gw": 12.19,
     "unav_forced_gw": 0.88,
-    "unav_gw": 12.99,
-    "avail_gw": 50.0
+    "unav_gw": 13.07,
+    "avail_gw": 49.92
    },
    {
     "date": "2026-12-15",
@@ -4974,10 +4974,10 @@
    },
    {
     "date": "2026-12-16",
-    "unav_planned_gw": 11.71,
+    "unav_planned_gw": 11.78,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.71,
-    "avail_gw": 51.28
+    "unav_gw": 11.78,
+    "avail_gw": 51.21
    },
    {
     "date": "2026-12-17",
@@ -7614,7 +7614,7 @@
     "unav_mw": 490,
     "nominal_mw": 905,
     "start": "2026-12-10T00:00",
-    "end": "2026-12-14T05:30",
+    "end": "2026-12-14T10:00",
     "ongoing": true,
     "reason": null
    },
@@ -8432,7 +8432,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1613 messages, 194 séries nucléaires"
+   "msg": "1618 messages, 196 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8546,10 +8546,10 @@
       "n": 40,
       "first": [
        "0",
-       "15.40755",
-       "98.04385"
+       "16.96568",
+       "100.4284"
       ],
-      "max": 5866.80078
+      "max": 6769.85986
      }
     ]
    },
@@ -8570,7 +8570,7 @@
        "380.28",
        "370.91998"
       ],
-      "max": 844.53998
+      "max": 813.93005
      }
     ]
    },
@@ -8591,7 +8591,7 @@
        "3730.88989",
        "3713.51001"
       ],
-      "max": 6449.52002
+      "max": 6629.83984
      }
     ]
    }
@@ -8611,10 +8611,10 @@
       "n": 40,
       "first": [
        "0",
-       "15.40755",
-       "98.04385"
+       "16.96568",
+       "100.4284"
       ],
-      "max": 5866.80078
+      "max": 6769.85986
      }
     ]
    },
@@ -8635,7 +8635,7 @@
        "380.28",
        "370.91998"
       ],
-      "max": 844.53998
+      "max": 813.93005
      }
     ]
    },
@@ -8656,7 +8656,7 @@
        "3730.88989",
        "3713.51001"
       ],
-      "max": 6449.52002
+      "max": 6629.83984
      }
     ]
    }
