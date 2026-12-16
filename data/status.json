@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:08:35Z",
+ "generated_at": "2026-12-16T16:16:46Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -89,7 +89,7 @@
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "13 jours"
+   "msg": "19 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -148,13 +148,13 @@
   },
   {
    "step": "ENTSO-E indisponibilités unités de production (A80)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"850b922911b3b44fe0caf086c8038dd4\",\"timestamp\":\"2026-12-16T08:15:26.950Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": ""
   },
   {
-   "step": "ENTSO-E indisponibilités groupes de production (A77)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"3c765d15e72973ed3e7213b8a4c069a1\",\"timestamp\":\"2026-12-16T08:15:32.263Z\",\"type\":\"error\",\"m'"
+   "step": "  nucléaire A80",
+   "ok": true,
+   "msg": "1639 messages, 196 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
