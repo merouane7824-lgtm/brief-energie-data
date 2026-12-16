@@ -2,9 +2,9 @@ OK   ENTSO-E prix day-ahead (A44)
 OK   ENTSO-E production réalisée par filière (A75)
 OK     flux BE : 35 jours
 OK     flux DE : 35 jours
-OK     flux CH : 35 jours
+FAIL   flux CH : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"3402a7f2fde1cad8c8f1b22a2b834dce","timestamp":"2026-12-16T06:05:10.050Z","type":"error","m'
 OK     flux IT : 35 jours
-OK     flux ES : 35 jours
+FAIL   flux ES : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"38520c7e6dde37781595222bb9680b9a","timestamp":"2026-12-16T06:06:08.407Z","type":"error","m'
 OK     flux GB : 35 jours
 OK   ENTSO-E échanges physiques aux frontières (A11)
 OK   ENTSO-E consommation réalisée (A65 A16)
@@ -27,9 +27,10 @@ FAIL RTE prévision WIND_OFFSHORE D-2 : HTTP 403 sur /open_api/generation_foreca
 FAIL RTE prévision WIND_OFFSHORE D-3 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévisions éolien/solaire
 OK   ENTSO-E capacité nucléaire installée (A68)
-OK   ENTSO-E indisponibilités unités de production (A80)
-OK     nucléaire A80 : 1634 messages, 189 séries nucléaires
+FAIL ENTSO-E indisponibilités unités de production (A80) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"2e9ddcba56aec711235f243a1d6a2e10","timestamp":"2026-12-16T06:09:18.611Z","type":"error","m'
+OK   ENTSO-E indisponibilités groupes de production (A77)
+OK     nucléaire A77 : 842 messages, 0 séries nucléaires
 OK   OMIP séance la plus récente (semaines, week-ends, mois, années)
 OK   OMIP historique des Cal
 OK     OMIP historique : 11 séances lues, 500 au total
-24 étapes OK, 10 en échec
+22 étapes OK, 13 en échec
