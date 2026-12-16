@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:29:31Z",
+ "generated_at": "2026-12-16T02:53:55Z",
  "today": "2026-12-16",
  "series": {
   "2026-11-11": {
@@ -1686,12 +1686,12 @@
    "src": {
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE WEEKLY",
+    "cons_gw": "RTE D-2",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
    "cons_min_gw": 53.2,
    "cons_max_gw": 69.78,
-   "cons_gw": 63.45,
+   "cons_gw": 60.95,
    "nuc_avail_gw": 51.48
   },
   {
@@ -4695,7 +4695,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-16T01:29:31Z",
+  "asof": "2026-12-16T02:53:55Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -8363,12 +8363,12 @@
   {
    "step": "RTE consommation J/J+1",
    "ok": true,
-   "msg": "2 jours"
+   "msg": "3 jours"
   },
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "17 jours"
+   "msg": "13 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -8448,7 +8448,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "12 séances lues, 500 au total"
+   "msg": "11 séances lues, 500 au total"
   }
  ],
  "diag": {
