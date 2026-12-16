@@ -4,7 +4,7 @@ OK     flux BE : 35 jours
 OK     flux DE : 35 jours
 OK     flux CH : 35 jours
 OK     flux IT : 35 jours
-OK     flux ES : 35 jours
+FAIL   flux ES : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"85f661da95892b7e46c0820556712e15","timestamp":"2026-12-16T21:21:09.745Z","type":"error","m'
 OK     flux GB : 35 jours
 OK   ENTSO-E échanges physiques aux frontières (A11)
 OK   ENTSO-E consommation réalisée (A65 A16)
@@ -31,5 +31,5 @@ OK   ENTSO-E indisponibilités unités de production (A80)
 OK     nucléaire A80 : 1639 messages, 195 séries nucléaires
 OK   OMIP séance la plus récente (semaines, week-ends, mois, années)
 OK   OMIP historique des Cal
-OK     OMIP historique : 11 séances lues, 500 au total
-24 étapes OK, 10 en échec
+OK     OMIP historique : 11 séances lues, 501 au total
+23 étapes OK, 11 en échec
