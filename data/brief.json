@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:32:04Z",
+ "generated_at": "2026-12-17T08:20:47Z",
  "today": "2026-12-17",
  "series": {
   "2026-11-12": {
@@ -1665,20 +1665,20 @@
    "cons_min_gw": 53.88,
    "cons_max_gw": 72.9,
    "solar_gw": 1.03,
-   "nuc_avail_gw": 48.21,
+   "nuc_avail_gw": 48.18,
    "wind_gw": 8.23
   },
   {
    "date": "2026-12-18",
    "src": {
+    "cons_gw": "RTE D-1",
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE D-2",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
+   "cons_gw": 60.65,
    "cons_min_gw": 53.2,
    "cons_max_gw": 69.78,
-   "cons_gw": 60.8,
    "nuc_avail_gw": 48.57
   },
   {
@@ -1686,13 +1686,13 @@
    "src": {
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE WEEKLY",
+    "cons_gw": "RTE D-2",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
    "cons_min_gw": 49.39,
    "cons_max_gw": 63.09,
-   "cons_gw": 56.51,
-   "nuc_avail_gw": 49.03
+   "cons_gw": 55.48,
+   "nuc_avail_gw": 48.92
   },
   {
    "date": "2026-12-20",
@@ -4695,7 +4695,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-16T23:32:04Z",
+  "asof": "2026-12-17T08:20:47Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -4981,9 +4981,9 @@
    {
     "date": "2026-12-17",
     "unav_planned_gw": 14.39,
-    "unav_forced_gw": 0.38,
-    "unav_gw": 14.78,
-    "avail_gw": 48.21
+    "unav_forced_gw": 0.42,
+    "unav_gw": 14.81,
+    "avail_gw": 48.18
    },
    {
     "date": "2026-12-18",
@@ -4994,10 +4994,10 @@
    },
    {
     "date": "2026-12-19",
-    "unav_planned_gw": 13.96,
+    "unav_planned_gw": 14.07,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.96,
-    "avail_gw": 49.03
+    "unav_gw": 14.07,
+    "avail_gw": 48.92
    },
    {
     "date": "2026-12-20",
@@ -7644,7 +7644,7 @@
     "unav_mw": 915,
     "nominal_mw": 915,
     "start": "2026-12-13T23:12",
-    "end": "2026-12-17T10:00",
+    "end": "2026-12-17T11:00",
     "ongoing": true,
     "reason": "Grève"
    },
@@ -8393,12 +8393,12 @@
   {
    "step": "RTE consommation J/J+1",
    "ok": true,
-   "msg": "2 jours"
+   "msg": "3 jours"
   },
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "20 jours"
+   "msg": "16 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -8463,7 +8463,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1629 messages, 192 séries nucléaires"
+   "msg": "1632 messages, 194 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8577,10 +8577,10 @@
       "n": 40,
       "first": [
        "0",
-       "7.84027",
-       "81.89048"
+       "8.03217",
+       "84.34058"
       ],
-      "max": 5111.82568
+      "max": 4864.37109
      }
     ]
    },
@@ -8601,7 +8601,7 @@
        "822.81995",
        "764.56"
       ],
-      "max": 1686.33997
+      "max": 1675.80994
      }
     ]
    },
@@ -8642,10 +8642,10 @@
       "n": 40,
       "first": [
        "0",
-       "7.84027",
-       "81.89048"
+       "8.03217",
+       "84.34058"
       ],
-      "max": 5111.82568
+      "max": 5488.79297
      }
     ]
    },
@@ -8666,7 +8666,7 @@
        "822.81995",
        "764.56"
       ],
-      "max": 1686.33997
+      "max": 1665.58997
      }
     ]
    },
