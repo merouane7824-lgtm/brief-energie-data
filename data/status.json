@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:20:47Z",
+ "generated_at": "2026-12-17T11:52:59Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -58,8 +58,8 @@
   },
   {
    "step": "ENTSO-E prévision conso semaine (A65 A31)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"5274e3b9a1b0724491f306c6b1c10296\",\"timestamp\":\"2026-12-17T11:56:45.200Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E prévision conso mois (A65 A32)",
@@ -89,7 +89,7 @@
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "16 jours"
+   "msg": "22 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -154,7 +154,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1632 messages, 194 séries nucléaires"
+   "msg": "1643 messages, 195 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
