@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:59:40Z",
+ "generated_at": "2026-12-17T21:28:35Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -18,8 +18,8 @@
   },
   {
    "step": "  flux DE",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"8a153dc12610c39315b916a9b452e603\",\"timestamp\":\"2026-12-17T18:01:04.713Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "  flux CH",
@@ -169,7 +169,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "11 séances lues, 501 au total"
+   "msg": "11 séances lues, 502 au total"
   }
  ]
 }
