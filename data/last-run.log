@@ -9,7 +9,7 @@ OK     flux GB : 35 jours
 OK   ENTSO-E échanges physiques aux frontières (A11)
 OK   ENTSO-E consommation réalisée (A65 A16)
 OK   ENTSO-E prévision conso J/J+1 (A65 A01)
-FAIL ENTSO-E prévision conso semaine (A65 A31) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"5274e3b9a1b0724491f306c6b1c10296","timestamp":"2026-12-17T11:56:45.200Z","type":"error","m'
+OK   ENTSO-E prévision conso semaine (A65 A31)
 OK   ENTSO-E prévision conso mois (A65 A32)
 OK   ENTSO-E prévision conso année (A65 A33)
 OK   ENTSO-E prévision éolien/solaire (A69)
@@ -32,4 +32,4 @@ OK     nucléaire A80 : 1643 messages, 195 séries nucléaires
 OK   OMIP séance la plus récente (semaines, week-ends, mois, années)
 OK   OMIP historique des Cal
 OK     OMIP historique : 11 séances lues, 501 au total
-23 étapes OK, 11 en échec
+24 étapes OK, 10 en échec
