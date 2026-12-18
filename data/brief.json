@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T08:21:15Z",
+ "generated_at": "2026-12-18T11:34:34Z",
  "today": "2026-12-18",
  "series": {
   "2026-11-13": {
@@ -1665,7 +1665,7 @@
    "cons_min_gw": 53.2,
    "cons_max_gw": 69.78,
    "solar_gw": 1.21,
-   "nuc_avail_gw": 46.88,
+   "nuc_avail_gw": 46.89,
    "wind_gw": 10.49
   },
   {
@@ -1676,7 +1676,7 @@
     "cons_max_gw": "ENTSO-E week-ahead",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "cons_gw": 54.96,
+   "cons_gw": 54.84,
    "cons_min_gw": 49.39,
    "cons_max_gw": 63.09,
    "nuc_avail_gw": 48.25
@@ -1691,7 +1691,7 @@
    },
    "cons_min_gw": 48.77,
    "cons_max_gw": 64.39,
-   "cons_gw": 53.96,
+   "cons_gw": 53.97,
    "nuc_avail_gw": 49.85
   },
   {
@@ -1702,8 +1702,8 @@
     "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "cons_min_gw": 48.59,
-   "cons_max_gw": 69.24,
+   "cons_min_gw": 48.68,
+   "cons_max_gw": 68.76,
    "cons_gw": 60.75,
    "nuc_avail_gw": 51.58
   },
@@ -1715,9 +1715,9 @@
     "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "cons_min_gw": 51.41,
-   "cons_max_gw": 69.75,
-   "cons_gw": 62.11,
+   "cons_min_gw": 51.65,
+   "cons_max_gw": 69.31,
+   "cons_gw": 62.14,
    "nuc_avail_gw": 51.58
   },
   {
@@ -1728,9 +1728,9 @@
     "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "cons_min_gw": 52.73,
-   "cons_max_gw": 69.14,
-   "cons_gw": 62.11,
+   "cons_min_gw": 53.68,
+   "cons_max_gw": 68.96,
+   "cons_gw": 62.69,
    "nuc_avail_gw": 51.58
   },
   {
@@ -1741,10 +1741,10 @@
     "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "cons_min_gw": 52.73,
-   "cons_max_gw": 64.96,
-   "cons_gw": 60.31,
-   "nuc_avail_gw": 51.63
+   "cons_min_gw": 54.71,
+   "cons_max_gw": 65.75,
+   "cons_gw": 61.6,
+   "nuc_avail_gw": 51.58
   },
   {
    "date": "2026-12-25",
@@ -1754,10 +1754,10 @@
     "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "cons_min_gw": 51.54,
-   "cons_max_gw": 60.26,
-   "cons_gw": 56.12,
-   "nuc_avail_gw": 52.71
+   "cons_min_gw": 50.02,
+   "cons_max_gw": 58.09,
+   "cons_gw": 54.3,
+   "nuc_avail_gw": 51.38
   },
   {
    "date": "2026-12-26",
@@ -1767,10 +1767,10 @@
     "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "cons_min_gw": 50.45,
-   "cons_max_gw": 63.76,
-   "cons_gw": 57.87,
-   "nuc_avail_gw": 52.9
+   "cons_min_gw": 48.97,
+   "cons_max_gw": 61.31,
+   "cons_gw": 56.13,
+   "nuc_avail_gw": 51.57
   },
   {
    "date": "2026-12-27",
@@ -1778,36 +1778,36 @@
     "cons_gw": "RTE WEEKLY",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "cons_gw": 57.04,
-   "nuc_avail_gw": 52.9
+   "cons_gw": 56.0,
+   "nuc_avail_gw": 51.57
   },
   {
    "date": "2026-12-28",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.9
+   "nuc_avail_gw": 51.57
   },
   {
    "date": "2026-12-29",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.37
+   "nuc_avail_gw": 51.04
   },
   {
    "date": "2026-12-30",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 52.94
+   "nuc_avail_gw": 51.61
   },
   {
    "date": "2026-12-31",
    "src": {
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
-   "nuc_avail_gw": 54.19
+   "nuc_avail_gw": 52.92
   },
   {
    "date": "2027-01-01",
@@ -4283,38 +4283,38 @@
    {
     "from": "2026-12-21",
     "to": "2026-12-21",
-    "min_gw": 48.59,
-    "max_gw": 69.24
+    "min_gw": 48.68,
+    "max_gw": 68.76
    },
    {
     "from": "2026-12-22",
     "to": "2026-12-22",
-    "min_gw": 51.41,
-    "max_gw": 69.75
+    "min_gw": 51.65,
+    "max_gw": 69.31
    },
    {
     "from": "2026-12-23",
     "to": "2026-12-23",
-    "min_gw": 52.73,
-    "max_gw": 69.14
+    "min_gw": 53.68,
+    "max_gw": 68.96
    },
    {
     "from": "2026-12-24",
     "to": "2026-12-24",
-    "min_gw": 52.73,
-    "max_gw": 64.96
+    "min_gw": 54.71,
+    "max_gw": 65.75
    },
    {
     "from": "2026-12-25",
     "to": "2026-12-25",
-    "min_gw": 51.54,
-    "max_gw": 60.26
+    "min_gw": 50.02,
+    "max_gw": 58.09
    },
    {
     "from": "2026-12-26",
     "to": "2026-12-26",
-    "min_gw": 50.45,
-    "max_gw": 63.76
+    "min_gw": 48.97,
+    "max_gw": 61.31
    }
   ],
   "month_ahead": [
@@ -4695,7 +4695,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-18T08:21:15Z",
+  "asof": "2026-12-18T11:34:34Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -4980,10 +4980,10 @@
    },
    {
     "date": "2026-12-18",
-    "unav_planned_gw": 16.11,
-    "unav_forced_gw": 0.0,
-    "unav_gw": 16.11,
-    "avail_gw": 46.88
+    "unav_planned_gw": 16.06,
+    "unav_forced_gw": 0.04,
+    "unav_gw": 16.1,
+    "avail_gw": 46.89
    },
    {
     "date": "2026-12-19",
@@ -5022,59 +5022,59 @@
    },
    {
     "date": "2026-12-24",
-    "unav_planned_gw": 11.36,
+    "unav_planned_gw": 11.41,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.36,
-    "avail_gw": 51.63
+    "unav_gw": 11.41,
+    "avail_gw": 51.58
    },
    {
     "date": "2026-12-25",
-    "unav_planned_gw": 10.28,
+    "unav_planned_gw": 11.61,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.28,
-    "avail_gw": 52.71
+    "unav_gw": 11.61,
+    "avail_gw": 51.38
    },
    {
     "date": "2026-12-26",
-    "unav_planned_gw": 10.09,
+    "unav_planned_gw": 11.42,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.09,
-    "avail_gw": 52.9
+    "unav_gw": 11.42,
+    "avail_gw": 51.57
    },
    {
     "date": "2026-12-27",
-    "unav_planned_gw": 10.09,
+    "unav_planned_gw": 11.42,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.09,
-    "avail_gw": 52.9
+    "unav_gw": 11.42,
+    "avail_gw": 51.57
    },
    {
     "date": "2026-12-28",
-    "unav_planned_gw": 10.09,
+    "unav_planned_gw": 11.42,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.09,
-    "avail_gw": 52.9
+    "unav_gw": 11.42,
+    "avail_gw": 51.57
    },
    {
     "date": "2026-12-29",
-    "unav_planned_gw": 10.62,
+    "unav_planned_gw": 11.95,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.62,
-    "avail_gw": 52.37
+    "unav_gw": 11.95,
+    "avail_gw": 51.04
    },
    {
     "date": "2026-12-30",
-    "unav_planned_gw": 10.05,
+    "unav_planned_gw": 11.38,
     "unav_forced_gw": 0.0,
-    "unav_gw": 10.05,
-    "avail_gw": 52.94
+    "unav_gw": 11.38,
+    "avail_gw": 51.61
    },
    {
     "date": "2026-12-31",
-    "unav_planned_gw": 8.8,
+    "unav_planned_gw": 10.07,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.8,
-    "avail_gw": 54.19
+    "unav_gw": 10.07,
+    "avail_gw": 52.92
    },
    {
     "date": "2027-01-01",
@@ -7564,7 +7564,7 @@
     "unav_mw": 1330,
     "nominal_mw": 1330,
     "start": "2026-09-17T17:00",
-    "end": "2026-12-24T23:00",
+    "end": "2026-12-31T23:00",
     "ongoing": true,
     "reason": null
    },
@@ -8378,7 +8378,7 @@
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "19 jours"
+   "msg": "25 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -8443,7 +8443,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1633 messages, 197 séries nucléaires"
+   "msg": "1636 messages, 197 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
