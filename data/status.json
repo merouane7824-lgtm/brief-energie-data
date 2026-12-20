@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:05:28Z",
+ "generated_at": "2026-12-20T17:27:25Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -13,28 +13,28 @@
   },
   {
    "step": "  flux BE",
-   "ok": true,
-   "msg": "35 jours"
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"d378f03e4a64e120c29db40e8725a970\",\"timestamp\":\"2026-12-20T17:29:50.644Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "  flux DE",
-   "ok": true,
-   "msg": "35 jours"
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"443ac7be3f66631ffc3cce15d74cb244\",\"timestamp\":\"2026-12-20T17:30:25.749Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "  flux CH",
-   "ok": true,
-   "msg": "35 jours"
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"182373fb40ad868da028e534c69bb0bc\",\"timestamp\":\"2026-12-20T17:30:32.125Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "  flux IT",
-   "ok": true,
-   "msg": "35 jours"
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"89b0a725cd7fd7befc429bb506f06034\",\"timestamp\":\"2026-12-20T17:30:38.535Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "  flux ES",
-   "ok": true,
-   "msg": "35 jours"
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"25e0a48291c7d7b1b4ba901716c6ad24\",\"timestamp\":\"2026-12-20T17:30:44.932Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "  flux GB",
@@ -53,8 +53,8 @@
   },
   {
    "step": "ENTSO-E prévision conso J/J+1 (A65 A01)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"9d02d68355b64528510eabdece7983e0\",\"timestamp\":\"2026-12-20T17:32:51.058Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E prévision conso semaine (A65 A31)",
@@ -154,7 +154,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1627 messages, 198 séries nucléaires"
+   "msg": "1629 messages, 200 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
