@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:42:10Z",
+ "generated_at": "2026-12-21T08:21:17Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -23,8 +23,8 @@
   },
   {
    "step": "  flux CH",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"b23d87bffb871fcec7e4fc7b075b06dc\",\"timestamp\":\"2026-12-20T20:45:13.142Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "  flux IT",
@@ -33,8 +33,8 @@
   },
   {
    "step": "  flux ES",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"6a4a3aa728b4067eb35f8daf34de40f2\",\"timestamp\":\"2026-12-20T20:46:27.025Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "  flux GB",
@@ -48,8 +48,8 @@
   },
   {
    "step": "ENTSO-E consommation réalisée (A65 A16)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"a40e4a37af4d13f464cb84b0405500f2\",\"timestamp\":\"2026-12-20T20:47:32.170Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": ""
   },
   {
    "step": "ENTSO-E prévision conso J/J+1 (A65 A01)",
@@ -89,7 +89,7 @@
   {
    "step": "RTE consommation hebdomadaire",
    "ok": true,
-   "msg": "17 jours"
+   "msg": "13 jours"
   },
   {
    "step": "RTE prévision SOLAR D-1",
@@ -143,8 +143,8 @@
   },
   {
    "step": "ENTSO-E capacité nucléaire installée (A68)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"36da5f9bc4335152182375ee30b19ee1\",\"timestamp\":\"2026-12-21T08:30:38.220Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E indisponibilités unités de production (A80)",
@@ -154,7 +154,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1629 messages, 200 séries nucléaires"
+   "msg": "1626 messages, 197 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -169,7 +169,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "10 séances lues, 503 au total"
+   "msg": "11 séances lues, 503 au total"
   }
  ]
 }
