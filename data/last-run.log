@@ -3,7 +3,7 @@ OK   ENTSO-E production réalisée par filière (A75)
 OK     flux BE : 35 jours
 OK     flux DE : 35 jours
 OK     flux CH : 35 jours
-OK     flux IT : 35 jours
+FAIL   flux IT : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"a7eb035d01d3a86d2210c09029891b1b","timestamp":"2026-12-21T23:50:45.985Z","type":"error","m'
 OK     flux ES : 35 jours
 OK     flux GB : 35 jours
 OK   ENTSO-E échanges physiques aux frontières (A11)
@@ -14,8 +14,8 @@ OK   ENTSO-E prévision conso mois (A65 A32)
 OK   ENTSO-E prévision conso année (A65 A33)
 OK   ENTSO-E prévision éolien/solaire (A69)
 OK   RTE jeton OAuth
-OK   RTE consommation J/J+1 : 3 jours
-OK   RTE consommation hebdomadaire : 13 jours
+OK   RTE consommation J/J+1 : 2 jours
+OK   RTE consommation hebdomadaire : 14 jours
 FAIL RTE prévision SOLAR D-1 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévision SOLAR D-2 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévision SOLAR D-3 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
@@ -27,9 +27,9 @@ FAIL RTE prévision WIND_OFFSHORE D-2 : HTTP 403 sur /open_api/generation_foreca
 FAIL RTE prévision WIND_OFFSHORE D-3 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévisions éolien/solaire
 OK   ENTSO-E capacité nucléaire installée (A68)
-FAIL ENTSO-E indisponibilités unités de production (A80) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"fe7e03775d6b355b80cf9449fc863df9","timestamp":"2026-12-21T21:25:33.709Z","type":"error","m'
-FAIL ENTSO-E indisponibilités groupes de production (A77) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"bc0a2662c91dac610cd907da092a000a","timestamp":"2026-12-21T21:25:39.112Z","type":"error","m'
+OK   ENTSO-E indisponibilités unités de production (A80)
+OK     nucléaire A80 : 1616 messages, 193 séries nucléaires
 OK   OMIP séance la plus récente (semaines, week-ends, mois, années)
 OK   OMIP historique des Cal
 OK     OMIP historique : 11 séances lues, 504 au total
-22 étapes OK, 12 en échec
+23 étapes OK, 11 en échec
