@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:32:52Z",
+ "generated_at": "2026-12-22T22:23:46Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -14,32 +14,32 @@
   {
    "step": "  flux BE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux DE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux CH",
    "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"2113fd2c9fab72edba0c0a21261aab78\",\"timestamp\":\"2026-12-22T19:35:31.810Z\",\"type\":\"error\",\"m'"
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"3a5a783df4394c7cb5f4339fccf6b4bb\",\"timestamp\":\"2026-12-22T22:27:07.743Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "  flux IT",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"cac99694c95b0b0543e8b16f8d6d582f\",\"timestamp\":\"2026-12-22T19:35:38.109Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "36 jours"
   },
   {
    "step": "  flux ES",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux GB",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "ENTSO-E échanges physiques aux frontières (A11)",
@@ -63,8 +63,8 @@
   },
   {
    "step": "ENTSO-E prévision conso mois (A65 A32)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"fec32fde938c7efb038583b851568323\",\"timestamp\":\"2026-12-22T22:31:09.132Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E prévision conso année (A65 A33)",
@@ -149,17 +149,12 @@
   {
    "step": "ENTSO-E indisponibilités unités de production (A80)",
    "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"93f0e04cc81aaf86e8e52d9250150eb7\",\"timestamp\":\"2026-12-22T19:42:57.008Z\",\"type\":\"error\",\"m'"
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"9e6d2bac981ac5247707389889e078e5\",\"timestamp\":\"2026-12-22T22:35:26.390Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E indisponibilités groupes de production (A77)",
-   "ok": true,
-   "msg": ""
-  },
-  {
-   "step": "  nucléaire A77",
-   "ok": true,
-   "msg": "896 messages, 0 séries nucléaires"
+   "ok": false,
+   "msg": "HTTP 527, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/interruptedConnection\":{\"id\":\"5ebf90abc6946d6825203cb7757c18ce\",\"timestamp\":\"2026-12-22T22:35:54.469Z\",\"type\":\"er'"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -174,7 +169,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "11 séances lues, 505 au total"
+   "msg": "10 séances lues, 505 au total"
   }
  ]
 }
