@@ -1,21 +1,21 @@
 OK   ENTSO-E prix day-ahead (A44)
-FAIL ENTSO-E production réalisée par filière (A75) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"36b42f4c468ac446ab2904a18bf413f2","timestamp":"2026-12-23T08:21:40.003Z","type":"error","m'
+OK   ENTSO-E production réalisée par filière (A75)
 OK     flux BE : 35 jours
-FAIL   flux DE : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"da0db19299f500f8bbd0412f61fcbb33","timestamp":"2026-12-23T08:22:36.318Z","type":"error","m'
-OK     flux CH : 35 jours
-FAIL   flux IT : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"ae36da134872b899dfb4677b8fe587b2","timestamp":"2026-12-23T08:23:57.320Z","type":"error","m'
+OK     flux DE : 35 jours
+FAIL   flux CH : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"3dce6835b47a328ec261de2a12fde5c9","timestamp":"2026-12-23T12:41:28.436Z","type":"error","m'
+OK     flux IT : 35 jours
 OK     flux ES : 35 jours
 OK     flux GB : 35 jours
 OK   ENTSO-E échanges physiques aux frontières (A11)
-OK   ENTSO-E consommation réalisée (A65 A16)
+FAIL ENTSO-E consommation réalisée (A65 A16) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"f94f98d1fb969f1872dfbdd2312d1e7f","timestamp":"2026-12-23T12:44:14.534Z","type":"error","m'
 OK   ENTSO-E prévision conso J/J+1 (A65 A01)
 OK   ENTSO-E prévision conso semaine (A65 A31)
 OK   ENTSO-E prévision conso mois (A65 A32)
-FAIL ENTSO-E prévision conso année (A65 A33) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"fb8067204c9462b5cad233f5e346cb39","timestamp":"2026-12-23T08:27:36.208Z","type":"error","m'
+OK   ENTSO-E prévision conso année (A65 A33)
 OK   ENTSO-E prévision éolien/solaire (A69)
 OK   RTE jeton OAuth
 OK   RTE consommation J/J+1 : 3 jours
-OK   RTE consommation hebdomadaire : 13 jours
+OK   RTE consommation hebdomadaire : 19 jours
 FAIL RTE prévision SOLAR D-1 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévision SOLAR D-2 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévision SOLAR D-3 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
@@ -26,10 +26,10 @@ FAIL RTE prévision WIND_OFFSHORE D-1 : HTTP 403 sur /open_api/generation_foreca
 FAIL RTE prévision WIND_OFFSHORE D-2 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévision WIND_OFFSHORE D-3 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévisions éolien/solaire
-OK   ENTSO-E capacité nucléaire installée (A68)
-FAIL ENTSO-E indisponibilités unités de production (A80) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"2a27acc78d3b3203468a218bf8491234","timestamp":"2026-12-23T08:30:13.038Z","type":"error","m'
-FAIL ENTSO-E indisponibilités groupes de production (A77) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"15699e85e12a44b126fadc208d563fc3","timestamp":"2026-12-23T08:30:42.101Z","type":"error","m'
+FAIL ENTSO-E capacité nucléaire installée (A68) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"df50c37086fd6c48abad672d6bbf1116","timestamp":"2026-12-23T12:47:12.199Z","type":"error","m'
+OK   ENTSO-E indisponibilités unités de production (A80)
+OK     nucléaire A80 : 1623 messages, 192 séries nucléaires
 OK   OMIP séance la plus récente (semaines, week-ends, mois, années)
 OK   OMIP historique des Cal
 OK     OMIP historique : 11 séances lues, 505 au total
-18 étapes OK, 16 en échec
+21 étapes OK, 13 en échec
