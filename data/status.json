@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:46:17Z",
+ "generated_at": "2026-12-24T19:05:53Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -48,8 +48,8 @@
   },
   {
    "step": "ENTSO-E consommation réalisée (A65 A16)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"7b3d375a6f56de355c6f6495ac8c5b90\",\"timestamp\":\"2026-12-24T19:10:29.823Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E prévision conso J/J+1 (A65 A01)",
@@ -169,7 +169,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "11 séances lues, 506 au total"
+   "msg": "11 séances lues, 507 au total"
   }
  ]
 }
