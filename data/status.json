@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:55:12Z",
+ "generated_at": "2026-12-25T22:09:05Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -14,7 +14,7 @@
   {
    "step": "  flux BE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux DE",
@@ -24,7 +24,7 @@
   {
    "step": "  flux CH",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux IT",
@@ -34,7 +34,7 @@
   {
    "step": "  flux ES",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux GB",
@@ -68,8 +68,8 @@
   },
   {
    "step": "ENTSO-E prévision conso année (A65 A33)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"097722f1b2a2b135f62a3ba801971b04\",\"timestamp\":\"2026-12-25T19:00:34.476Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": ""
   },
   {
    "step": "ENTSO-E prévision éolien/solaire (A69)",
