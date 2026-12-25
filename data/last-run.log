@@ -4,10 +4,10 @@ OK     flux BE : 35 jours
 OK     flux DE : 35 jours
 OK     flux CH : 35 jours
 OK     flux IT : 35 jours
-FAIL   flux ES : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"ef27ccb4686265ce49db796c57dad7de","timestamp":"2026-12-25T12:38:12.526Z","type":"error","m'
-FAIL   flux GB : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"bd07d8e75efe027cef586a45972382ad","timestamp":"2026-12-25T12:38:57.524Z","type":"error","m'
+OK     flux ES : 35 jours
+OK     flux GB : 35 jours
 OK   ENTSO-E échanges physiques aux frontières (A11)
-FAIL ENTSO-E consommation réalisée (A65 A16) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"664d4863201cedf4571d993670a2383f","timestamp":"2026-12-25T12:39:10.481Z","type":"error","m'
+OK   ENTSO-E consommation réalisée (A65 A16)
 OK   ENTSO-E prévision conso J/J+1 (A65 A01)
 OK   ENTSO-E prévision conso semaine (A65 A31)
 OK   ENTSO-E prévision conso mois (A65 A32)
@@ -27,9 +27,9 @@ FAIL RTE prévision WIND_OFFSHORE D-2 : HTTP 403 sur /open_api/generation_foreca
 FAIL RTE prévision WIND_OFFSHORE D-3 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévisions éolien/solaire
 OK   ENTSO-E capacité nucléaire installée (A68)
-FAIL ENTSO-E indisponibilités unités de production (A80) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"fe9decc4172612db96d8c2e297d2c5fc","timestamp":"2026-12-25T12:44:31.965Z","type":"error","m'
-FAIL ENTSO-E indisponibilités groupes de production (A77) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"07ee54b8d92999ae03084a12d9f522cc","timestamp":"2026-12-25T12:45:21.410Z","type":"error","m'
+OK   ENTSO-E indisponibilités unités de production (A80)
+OK     nucléaire A80 : 1562 messages, 189 séries nucléaires
 OK   OMIP séance la plus récente (semaines, week-ends, mois, années)
 OK   OMIP historique des Cal
 OK     OMIP historique : 11 séances lues, 507 au total
-19 étapes OK, 15 en échec
+24 étapes OK, 10 en échec

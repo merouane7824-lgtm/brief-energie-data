@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:33:35Z",
+ "generated_at": "2026-12-25T14:40:14Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -33,13 +33,13 @@
   },
   {
    "step": "  flux ES",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"ef27ccb4686265ce49db796c57dad7de\",\"timestamp\":\"2026-12-25T12:38:12.526Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "  flux GB",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"bd07d8e75efe027cef586a45972382ad\",\"timestamp\":\"2026-12-25T12:38:57.524Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "ENTSO-E échanges physiques aux frontières (A11)",
@@ -48,8 +48,8 @@
   },
   {
    "step": "ENTSO-E consommation réalisée (A65 A16)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"664d4863201cedf4571d993670a2383f\",\"timestamp\":\"2026-12-25T12:39:10.481Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": ""
   },
   {
    "step": "ENTSO-E prévision conso J/J+1 (A65 A01)",
@@ -148,13 +148,13 @@
   },
   {
    "step": "ENTSO-E indisponibilités unités de production (A80)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"fe9decc4172612db96d8c2e297d2c5fc\",\"timestamp\":\"2026-12-25T12:44:31.965Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": ""
   },
   {
-   "step": "ENTSO-E indisponibilités groupes de production (A77)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"07ee54b8d92999ae03084a12d9f522cc\",\"timestamp\":\"2026-12-25T12:45:21.410Z\",\"type\":\"error\",\"m'"
+   "step": "  nucléaire A80",
+   "ok": true,
+   "msg": "1562 messages, 189 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
