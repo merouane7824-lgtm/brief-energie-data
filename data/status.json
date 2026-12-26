@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:47:29Z",
+ "generated_at": "2026-12-26T21:03:12Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -143,18 +143,23 @@
   },
   {
    "step": "ENTSO-E capacité nucléaire installée (A68)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"7e69b961c046814e835eba70827c173e\",\"timestamp\":\"2026-12-26T21:13:02.119Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E indisponibilités unités de production (A80)",
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"97e5f9626cdd92bb17189ba011250d99\",\"timestamp\":\"2026-12-26T21:15:47.359Z\",\"type\":\"error\",\"m'"
+  },
+  {
+   "step": "ENTSO-E indisponibilités groupes de production (A77)",
    "ok": true,
    "msg": ""
   },
   {
-   "step": "  nucléaire A80",
+   "step": "  nucléaire A77",
    "ok": true,
-   "msg": "1552 messages, 190 séries nucléaires"
+   "msg": "871 messages, 0 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
