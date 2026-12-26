@@ -26,11 +26,10 @@ FAIL RTE prévision WIND_OFFSHORE D-1 : HTTP 403 sur /open_api/generation_foreca
 FAIL RTE prévision WIND_OFFSHORE D-2 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévision WIND_OFFSHORE D-3 : HTTP 403 sur /open_api/generation_forecast/v2/forecasts : b''
 FAIL RTE prévisions éolien/solaire
-FAIL ENTSO-E capacité nucléaire installée (A68) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"fe4360bfb2eb174171034ff03ea86d25","timestamp":"2026-12-26T12:01:28.716Z","type":"error","m'
-FAIL ENTSO-E indisponibilités unités de production (A80) : HTTP 599, réponse non XML : b'{"uuAppErrorMap":{"uu-gateway-router/connectTimeout":{"id":"d24954c3dd2902398cce511054a3b09f","timestamp":"2026-12-26T12:03:08.930Z","type":"error","m'
-OK   ENTSO-E indisponibilités groupes de production (A77)
-OK     nucléaire A77 : 871 messages, 0 séries nucléaires
+OK   ENTSO-E capacité nucléaire installée (A68)
+OK   ENTSO-E indisponibilités unités de production (A80)
+OK     nucléaire A80 : 1552 messages, 190 séries nucléaires
 OK   OMIP séance la plus récente (semaines, week-ends, mois, années)
 OK   OMIP historique des Cal
 OK     OMIP historique : 11 séances lues, 507 au total
-23 étapes OK, 12 en échec
+24 étapes OK, 10 en échec
