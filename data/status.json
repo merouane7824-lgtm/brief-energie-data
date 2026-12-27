@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:11:23Z",
+ "generated_at": "2026-12-27T21:34:07Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -13,8 +13,8 @@
   },
   {
    "step": "  flux BE",
-   "ok": true,
-   "msg": "35 jours"
+   "ok": false,
+   "msg": "HTTP 527, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/interruptedConnection\":{\"id\":\"1e6e77469c0e60a07876a07ff81d296b\",\"timestamp\":\"2026-12-27T21:35:55.372Z\",\"type\":\"er'"
   },
   {
    "step": "  flux DE",
@@ -53,13 +53,13 @@
   },
   {
    "step": "ENTSO-E prévision conso J/J+1 (A65 A01)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"98c91dd711b70347a79d1bdf72b5669b\",\"timestamp\":\"2026-12-27T21:40:35.074Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E prévision conso semaine (A65 A31)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"e911b68b7f81dfb8b1cf4ac97488f05c\",\"timestamp\":\"2026-12-27T21:40:40.431Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E prévision conso mois (A65 A32)",
@@ -148,18 +148,13 @@
   },
   {
    "step": "ENTSO-E indisponibilités unités de production (A80)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"2c25d16cb635aa1cab996195291ea33f\",\"timestamp\":\"2026-12-27T18:20:55.745Z\",\"type\":\"error\",\"m'"
-  },
-  {
-   "step": "ENTSO-E indisponibilités groupes de production (A77)",
    "ok": true,
    "msg": ""
   },
   {
-   "step": "  nucléaire A77",
+   "step": "  nucléaire A80",
    "ok": true,
-   "msg": "871 messages, 0 séries nucléaires"
+   "msg": "1549 messages, 188 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
