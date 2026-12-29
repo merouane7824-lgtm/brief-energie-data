@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:43:34Z",
+ "generated_at": "2026-12-29T20:17:28Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -18,8 +18,8 @@
   },
   {
    "step": "  flux DE",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"dd1869c596c6705aed220cec952bd656\",\"timestamp\":\"2026-12-29T15:45:48.879Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "  flux CH",
@@ -28,8 +28,8 @@
   },
   {
    "step": "  flux IT",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"75f29b4cfa027a6deeae763419ce526f\",\"timestamp\":\"2026-12-29T15:47:18.158Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "  flux ES",
@@ -154,7 +154,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1539 messages, 190 séries nucléaires"
+   "msg": "1541 messages, 191 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -169,7 +169,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "12 séances lues, 508 au total"
+   "msg": "12 séances lues, 509 au total"
   }
  ]
 }
