@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:17:28Z",
+ "generated_at": "2026-12-29T22:49:17Z",
  "today": "2026-12-29",
  "series": {
   "2026-11-24": {
@@ -1751,7 +1751,7 @@
    },
    "cons_min_gw": 51.49,
    "cons_max_gw": 65.64,
-   "cons_gw": 55.44,
+   "cons_gw": 55.45,
    "nuc_avail_gw": 48.47
   },
   {
@@ -4743,7 +4743,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-29T20:17:28Z",
+  "asof": "2026-12-29T22:49:17Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -8351,32 +8351,32 @@
   {
    "step": "  flux BE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux DE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux CH",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux IT",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux ES",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux GB",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "ENTSO-E échanges physiques aux frontières (A11)",
@@ -8506,7 +8506,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "12 séances lues, 509 au total"
+   "msg": "11 séances lues, 509 au total"
   }
  ],
  "diag": {
