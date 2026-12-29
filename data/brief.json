@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:14:19Z",
+ "generated_at": "2026-12-29T08:21:01Z",
  "today": "2026-12-29",
  "series": {
   "2026-11-24": {
@@ -1496,14 +1496,14 @@
    "wind_gw": 5.6,
    "pump_gw": 0.84,
    "exp_borders": {
-    "BE": 2.42,
+    "BE": 2.43,
     "DE": 2.84,
     "CH": 2.76,
     "IT": 1.79,
     "ES": 0.7,
     "GB": 2.27
    },
-   "exp_net_gw": 12.78,
+   "exp_net_gw": 12.79,
    "load_gw": 50.43
   },
   "2026-12-26": {
@@ -1692,21 +1692,21 @@
    "cons_min_gw": 51.01,
    "cons_max_gw": 65.69,
    "solar_gw": 1.44,
-   "nuc_avail_gw": 47.9,
+   "nuc_avail_gw": 47.83,
    "wind_gw": 7.45
   },
   {
    "date": "2026-12-30",
    "src": {
+    "cons_gw": "RTE D-1",
     "cons_min_gw": "ENTSO-E week-ahead",
     "cons_max_gw": "ENTSO-E week-ahead",
-    "cons_gw": "RTE D-2",
     "nuc_avail_gw": "ENTSO-E indisponibilités"
    },
+   "cons_gw": 55.4,
    "cons_min_gw": 50.7,
    "cons_max_gw": 65.88,
-   "cons_gw": 55.6,
-   "nuc_avail_gw": 48.84
+   "nuc_avail_gw": 48.79
   },
   {
    "date": "2026-12-31",
@@ -1718,8 +1718,8 @@
    },
    "cons_min_gw": 51.49,
    "cons_max_gw": 65.64,
-   "cons_gw": 56.11,
-   "nuc_avail_gw": 49.68
+   "cons_gw": 55.8,
+   "nuc_avail_gw": 49.66
   },
   {
    "date": "2027-01-01",
@@ -4680,7 +4680,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-29T01:14:19Z",
+  "asof": "2026-12-29T08:21:01Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -4966,23 +4966,23 @@
    {
     "date": "2026-12-29",
     "unav_planned_gw": 14.7,
-    "unav_forced_gw": 0.39,
-    "unav_gw": 15.09,
-    "avail_gw": 47.9
+    "unav_forced_gw": 0.46,
+    "unav_gw": 15.16,
+    "avail_gw": 47.83
    },
    {
     "date": "2026-12-30",
     "unav_planned_gw": 14.15,
-    "unav_forced_gw": 0.0,
-    "unav_gw": 14.15,
-    "avail_gw": 48.84
+    "unav_forced_gw": 0.05,
+    "unav_gw": 14.2,
+    "avail_gw": 48.79
    },
    {
     "date": "2026-12-31",
-    "unav_planned_gw": 13.31,
+    "unav_planned_gw": 13.33,
     "unav_forced_gw": 0.0,
-    "unav_gw": 13.31,
-    "avail_gw": 49.68
+    "unav_gw": 13.33,
+    "avail_gw": 49.66
    },
    {
     "date": "2027-01-01",
@@ -7654,6 +7654,16 @@
     "reason": null
    },
    {
+    "unit": "ST LAURENT 1",
+    "type": "forced",
+    "unav_mw": 110,
+    "nominal_mw": 915,
+    "start": "2026-12-29T09:04",
+    "end": "2026-12-30T09:04",
+    "ongoing": true,
+    "reason": "La durée indiquée de l'indisponibilité correspond à une durée forfaitaire de 24h"
+   },
+   {
     "unit": "CATTENOM 1",
     "type": "planned",
     "unav_mw": 1300,
@@ -8428,7 +8438,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1532 messages, 185 séries nucléaires"
+   "msg": "1535 messages, 187 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8542,10 +8552,10 @@
       "n": 40,
       "first": [
        "0",
-       "13.798",
-       "89.96409"
+       "14.84154",
+       "90.33578"
       ],
-      "max": 7036.87402
+      "max": 6723.37842
      }
     ]
    },
@@ -8566,7 +8576,7 @@
        "701.38995",
        "731.06"
       ],
-      "max": 1194.41003
+      "max": 1202.42004
      }
     ]
    },
@@ -8587,7 +8597,7 @@
        "5165.1001",
        "5200.71973"
       ],
-      "max": 9647.38965
+      "max": 10393.83984
      }
     ]
    }
@@ -8607,10 +8617,10 @@
       "n": 40,
       "first": [
        "0",
-       "13.798",
-       "89.96409"
+       "14.84154",
+       "90.33578"
       ],
-      "max": 7036.87402
+      "max": 7079.52686
      }
     ]
    },
@@ -8631,7 +8641,7 @@
        "701.38995",
        "731.06"
       ],
-      "max": 1194.41003
+      "max": 1213.83008
      }
     ]
    },
@@ -8652,7 +8662,7 @@
        "5165.1001",
        "5200.71973"
       ],
-      "max": 9647.38965
+      "max": 10804.29004
      }
     ]
    }
