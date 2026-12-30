@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:50:02Z",
+ "generated_at": "2026-12-30T22:54:52Z",
  "today": "2026-12-30",
  "series": {
   "2026-11-25": {
@@ -1721,7 +1721,7 @@
    "cons_min_gw": 50.7,
    "cons_max_gw": 65.88,
    "solar_gw": 1.04,
-   "nuc_avail_gw": 47.61,
+   "nuc_avail_gw": 47.57,
    "wind_gw": 13.45
   },
   {
@@ -1738,7 +1738,7 @@
    "cons_min_gw": 51.49,
    "cons_max_gw": 65.64,
    "solar_gw": 1.61,
-   "nuc_avail_gw": 48.45,
+   "nuc_avail_gw": 48.18,
    "wind_gw": 17.19
   },
   {
@@ -1751,7 +1751,7 @@
    },
    "cons_min_gw": 50.41,
    "cons_max_gw": 59.04,
-   "cons_gw": 53.04,
+   "cons_gw": 53.08,
    "nuc_avail_gw": 50.05
   },
   {
@@ -4743,7 +4743,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2026-12-30T19:50:02Z",
+  "asof": "2026-12-30T22:54:52Z",
   "installed_gw": 62.99,
   "daily": [
    {
@@ -5029,16 +5029,16 @@
    {
     "date": "2026-12-30",
     "unav_planned_gw": 13.92,
-    "unav_forced_gw": 1.45,
-    "unav_gw": 15.38,
-    "avail_gw": 47.61
+    "unav_forced_gw": 1.49,
+    "unav_gw": 15.42,
+    "avail_gw": 47.57
    },
    {
     "date": "2026-12-31",
     "unav_planned_gw": 14.43,
-    "unav_forced_gw": 0.11,
-    "unav_gw": 14.54,
-    "avail_gw": 48.45
+    "unav_forced_gw": 0.38,
+    "unav_gw": 14.81,
+    "avail_gw": 48.18
    },
    {
     "date": "2027-01-01",
@@ -7702,7 +7702,7 @@
     "unav_mw": 1300,
     "nominal_mw": 1300,
     "start": "2026-12-29T16:39",
-    "end": "2026-12-31T02:00",
+    "end": "2026-12-31T07:00",
     "ongoing": true,
     "reason": null
    },
@@ -8345,27 +8345,27 @@
   {
    "step": "  flux BE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux DE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux CH",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux IT",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux ES",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux GB",
@@ -8485,7 +8485,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1534 messages, 190 séries nucléaires"
+   "msg": "1535 messages, 191 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -8500,7 +8500,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "12 séances lues, 510 au total"
+   "msg": "11 séances lues, 510 au total"
   }
  ],
  "diag": {
