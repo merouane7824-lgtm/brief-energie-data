@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:59:22Z",
+ "generated_at": "2026-12-30T19:50:02Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
@@ -68,8 +68,8 @@
   },
   {
    "step": "ENTSO-E prévision conso année (A65 A33)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"ee399357707a5a1a524475d93e495921\",\"timestamp\":\"2026-12-30T15:05:35.173Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": ""
   },
   {
    "step": "ENTSO-E prévision éolien/solaire (A69)",
@@ -154,7 +154,7 @@
   {
    "step": "  nucléaire A80",
    "ok": true,
-   "msg": "1533 messages, 190 séries nucléaires"
+   "msg": "1534 messages, 190 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
@@ -169,7 +169,7 @@
   {
    "step": "  OMIP historique",
    "ok": true,
-   "msg": "12 séances lues, 509 au total"
+   "msg": "12 séances lues, 510 au total"
   }
  ]
 }
