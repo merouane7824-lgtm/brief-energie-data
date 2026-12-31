@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T15:12:51Z",
+ "generated_at": "2026-12-31T20:04:25Z",
  "steps": [
   {
    "step": "ENTSO-E prix day-ahead (A44)",
-   "ok": true,
-   "msg": ""
+   "ok": false,
+   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"8bbf93eb48e800c361c015d80bb3532d\",\"timestamp\":\"2026-12-31T20:04:30.617Z\",\"type\":\"error\",\"m'"
   },
   {
    "step": "ENTSO-E production réalisée par filière (A75)",
@@ -28,8 +28,8 @@
   },
   {
    "step": "  flux IT",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"90fcc7d115b3e772d92609c1cb0f0263\",\"timestamp\":\"2026-12-31T15:15:34.363Z\",\"type\":\"error\",\"m'"
+   "ok": true,
+   "msg": "35 jours"
   },
   {
    "step": "  flux ES",
@@ -148,18 +148,13 @@
   },
   {
    "step": "ENTSO-E indisponibilités unités de production (A80)",
-   "ok": false,
-   "msg": "HTTP 599, réponse non XML : b'{\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"74e25d300bded6421975dc526ff587b7\",\"timestamp\":\"2026-12-31T15:21:13.069Z\",\"type\":\"error\",\"m'"
-  },
-  {
-   "step": "ENTSO-E indisponibilités groupes de production (A77)",
    "ok": true,
    "msg": ""
   },
   {
-   "step": "  nucléaire A77",
+   "step": "  nucléaire A80",
    "ok": true,
-   "msg": "860 messages, 0 séries nucléaires"
+   "msg": "1530 messages, 196 séries nucléaires"
   },
   {
    "step": "OMIP séance la plus récente (semaines, week-ends, mois, années)",
