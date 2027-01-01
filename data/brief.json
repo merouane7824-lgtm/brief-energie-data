@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:15:50Z",
+ "generated_at": "2027-01-01T22:51:51Z",
  "today": "2027-01-01",
  "series": {
   "2026-11-27": {
@@ -1746,7 +1746,7 @@
    },
    "cons_min_gw": 47.83,
    "cons_max_gw": 61.27,
-   "cons_gw": 63.12
+   "cons_gw": 63.01
   },
   {
    "date": "2027-01-04",
@@ -2245,7 +2245,7 @@
   ]
  },
  "nuclear": {
-  "asof": "2027-01-01T20:15:50Z",
+  "asof": "2027-01-01T22:51:51Z",
   "installed_gw": null,
   "daily": [
    {
@@ -2519,45 +2519,45 @@
    },
    {
     "date": "2027-01-05",
-    "unav_planned_gw": 11.6,
+    "unav_planned_gw": 13.1,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.6
+    "unav_gw": 13.1
    },
    {
     "date": "2027-01-06",
-    "unav_planned_gw": 11.38,
+    "unav_planned_gw": 12.88,
     "unav_forced_gw": 0.0,
-    "unav_gw": 11.38
+    "unav_gw": 12.88
    },
    {
     "date": "2027-01-07",
-    "unav_planned_gw": 9.2,
+    "unav_planned_gw": 10.7,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.2
+    "unav_gw": 10.7
    },
    {
     "date": "2027-01-08",
-    "unav_planned_gw": 9.08,
+    "unav_planned_gw": 10.58,
     "unav_forced_gw": 0.0,
-    "unav_gw": 9.08
+    "unav_gw": 10.58
    },
    {
     "date": "2027-01-09",
-    "unav_planned_gw": 8.31,
+    "unav_planned_gw": 9.81,
     "unav_forced_gw": 0.0,
-    "unav_gw": 8.31
+    "unav_gw": 9.81
    },
    {
     "date": "2027-01-10",
-    "unav_planned_gw": 6.92,
+    "unav_planned_gw": 8.42,
     "unav_forced_gw": 0.0,
-    "unav_gw": 6.92
+    "unav_gw": 8.42
    },
    {
     "date": "2027-01-11",
-    "unav_planned_gw": 6.05,
+    "unav_planned_gw": 7.49,
     "unav_forced_gw": 0.0,
-    "unav_gw": 6.05
+    "unav_gw": 7.49
    },
    {
     "date": "2027-01-12",
@@ -4815,7 +4815,7 @@
     "unav_mw": 1500,
     "nominal_mw": 1500,
     "start": "2027-01-02T11:30",
-    "end": "2027-01-05T00:00",
+    "end": "2027-01-11T23:00",
     "ongoing": false,
     "reason": null
    },
@@ -5458,32 +5458,32 @@
   {
    "step": "  flux BE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux DE",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux CH",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux IT",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux ES",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "  flux GB",
    "ok": true,
-   "msg": "35 jours"
+   "msg": "36 jours"
   },
   {
    "step": "ENTSO-E échanges physiques aux frontières (A11)",
